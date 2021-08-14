@@ -1,0 +1,103 @@
+# Table of Contents
+<details>
+<summary>Click to expand Table of Contents</summary>
+
+* [Visual](#visual)
+  * [Color Grade Fade](#color-grade-fade)
+  * [Rainbow Spinner Color Fade](#rainbow-spinner-color-fade)
+  * [Gradient Dust](#gradient-dust)
+  * [Madeline Silhouette](#madeline-silhouette)
+  * [Madeline Ponytail](#madeline-ponytail)
+* [Camera](#camera)
+  * [Camera Catchup Speed](#camera-catchup-speed)
+  * [Flag-Toggled Camera](#flag-toggled-camera)
+  * [Camera Offset Border](#camera-offset-border)
+  * [One-Way- Camera](#one-way-camera)
+* [Gameplay](#gameplay)
+  * [Strawberry Collection Field](#strawberry-collection-field)
+  * [Pop Strawberry Seeds](#pop-strawberry-seeds)
+  * [Pause Badeline Bosses](#pause-badeline-bosses)
+  * [Disable Ice Physics](#disable-ice-physice)
+  * [Activate Timed Touch Switches Timer](#activate-timed-touch-switches-timer)
+* [Audio]
+  * [Persistent Music Fade](#persistent-music-fade)
+  * [Speed-Bades Music Param](#speed-based-music-param)
+  * [Ambience Volume](#ambience-volume)
+
+</details>
+
+## Visual
+
+### Color Grade Fade
+
+A trigger allowing to fade between two color grades in a similar way as Light Fade Trigger (color grade A on the left, color grade B on the right).
+
+### Rainbow Spinner Color Fade
+
+Allows to switch between two rainbow spinner colors smoothly within the same screen. When using this, place a Rainbow Spinner Color Trigger on each spawn point in the room to ensure the spinner color is correct if the player dies in the room.
+
+### Gradient Dust
+
+Gives the dust sprites in your rooms a color gradient, similarly to rainbow spinners.
+
+### Madeline Silhouette
+
+A trigger turning Madeline into a ghost playback. Madeline's color will match her hair color.
+
+### Madeline Ponytail
+
+A trigger turning on another skin for Madeline, changing her hair color and appearance to look more like a ponytail.
+
+## Camera
+
+### Camera Catchup Speed
+
+Allows to set how fast the camera reaches its target. This is useful for really fast sections, where growing offsets would be necessary otherwise.
+
+### Flag-Toggled Camera
+
+Camera offset, camera target and smooth camera offset triggers you can turn on or off with a session flag.
+
+### Camera Offset Border
+
+This trigger will act as a screen border for the camera. This can be used to stick the camera in a part of the room that is bigger than one screen. The border can be toggled by the player position (for example, only be active if the player is on the top-left of it), and/or with a flag.
+
+### One-Way Camera
+
+Prevents the camera from going in some directions while the player is in it. For example, it can make the camera go to the right only in an area of your map. Also has an option to block the player if they try to go in a blocked direction, and can be toggled with a flag.
+
+## Gameplay
+
+### Strawberry Collection Field
+
+A zone where strawberries are collected, even if Madeline is not on the ground. The opposite of Strawberry Blockfield, if you want.
+
+### Pop Strawberry Seeds
+
+Madeline will lose all the strawberry seeds she is carrying when entering this trigger.
+
+### Pause Badeline Bosses
+
+Badeline bosses will stop attacking Madeline while she sits inside this trigger.
+
+### Disable Ice Physics
+
+Makes the ground not slippery even in ice mode.
+
+### Activate Timed Touch Switches Timer (requires Outback Helper)
+
+This will freeze the timer of timed touch switches (from Outback Helper) until you hit the trigger, which can be useful if you want to give the player a break before the timer starts.
+
+## Audio
+
+### Persistent Music Fade
+
+Similarly to a music fade trigger, this allows you to make any music parameter fade, but the new value of the parameter will persist even if the player dies or saves & quits.
+
+### Speed-Based Music Param
+
+This allows modulating a music param depending on the player's speed, for example to enable a layer or make it louder when the player is fast enough. The change is persistent (the music param will continue to be adjusted even when the player leaves the trigger and goes to other screens), but you can override/disable this with another trigger.
+
+### Ambience Volume
+
+Allows you to lower the ambience volume, much like music fade triggers.
