@@ -3,6 +3,7 @@
 [Helper List](Helper-List)  
 
 ## General
+[Jackal](Jackal)  
 
 ## AltSidesHelper
 [AltSides Home](AltSides-Home)  
