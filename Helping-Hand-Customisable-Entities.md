@@ -1,0 +1,77 @@
+# Table of Contents
+<details>
+<summary>Click to expand Table of Contents</summary>
+
+* [Gameplay](#gameplay)
+  * [Custom Sandwich Lava](#custom-sandwich-lava)
+  * [Customizable Crumble Blocks](#customizable-crumble-blocks)
+  * [Customizable Refill](#customizable-refill)
+  * [Secret Berry](#secret-berry)
+  * [Golden Strawberry with Custom Conditions](#golden-strawberry-with-custom-conditions)
+* [Visual](#visual)
+  * [Reskinnable Star Track/Rotate Spinner](#reskinnable-star-track-and-rotate-spinner)
+  * [Reskinnable Swap Blocks and Reskinnable Kevins](#reskinnable-swap-blocks-and-reskinnable-kevins)
+  * [Customizable Glass Blocks](#customizable-glass-blocks)
+  * [Custom Summit Checkpoints](#custom-summit-checkpoints)
+  * [Reskinnable Floating Debris](#reskinnable-floating-depris)
+  * [Reskinnable Playback Billboards](#reskinnable-playback-billboards)
+  * [Custom Seeker Barrier](#custom-seeker-barriers)
+  * [Custom Memorial with Dreaming Option](#custom-memorial-with-dreaming-option)
+
+</details>
+
+## Gameplay
+
+### Custom Sandwich Lava
+
+Sandwich lava with customizable direction, speed, gap and colors. You can also change these settings mid-room by placing a Custom Sandwich Lava Settings Trigger!
+
+### Customizable Crumble Blocks
+
+Crumble blocks that don't respawn after they crumbled, or that respawn after a custom delay. They can also be grouped, so that crumble platforms next to each other crumble together. You can also reskin the outline that appears while they are respawning.
+
+### Customizable Refill
+
+Refill with customizable sprite, particle colors and respawn time.
+
+### Secret Berry
+
+Allows you to make your own "secret" berry with custom sprites, sounds and particle colors! The berry won't appear in chapter select and pause menu, and you can pick if it counts in the total number of berries in the chapter or not.
+
+### Golden Strawberry with Custom Conditions
+
+A golden berry that can appear even if the player didn't finish the map, didn't unlock C-sides yet and/or died if you want it to.
+
+## Visual
+
+### Reskinnable Star Track and Rotate Spinner
+
+Star track/rotate spinners from chapter 9, except you can change their textures and particle colors.
+
+### Reskinnable Swap Block and Reskinnable Kevin
+
+Like regular Swap Blocks and Kevins, except you can change all their textures. You can also change the sounds of the swap block!
+
+### Customizable Glass Blocks
+
+Glass Blocks with customizable background color and star colors. Default values try to replicate the colors seen on early Farewell screenshots. When using those, you should place a Customizable Glass Block Controller in the room, as this is the one allowing you to set the colors.
+
+### Custom Summit Checkpoints
+
+Summit checkpoints that can display more than just numbers. You can have minuses, question marks, or make your own digits! You can also completely reskin the checkpoint, and change the confetti colors.
+
+### Reskinnable Floating Debris
+
+Reskinnable version of the decorative floating debris found in Farewell.
+
+### Reskinnable Playback Billboards
+
+Playback billboards as seen in the wavedash tutorial in Farewell, except you can reskin their borders and disable their extra bloom.
+
+### Custom Seeker Barriers
+
+A seeker barrier which allows you to change the background color and/or particle color and direction. If you want to change all seeker barriers on the screen to the same settings, you can use a Seeker Barrier Color Controller instead.
+
+### Custom Memorial with Dreaming option
+
+This is the Custom Memorial from Everest, but with an extra "dreaming" option allowing you to pick between the "not dreaming" (end of chapter 1) and the "dreaming" (beginning of chapter 2) memorial. The Everest memorial uses the "Dreaming" checkbox in map metadata for this; if using this checkbox doesn't have side-effects, you don't need this.
