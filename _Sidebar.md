@@ -1,6 +1,6 @@
 ## Meta
-[Home](Home)
-[Helper List](Helper-List)
+[Home](Home)  
+[Helper List](Helper-List)  
 
 ## General
 
