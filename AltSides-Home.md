@@ -6,7 +6,7 @@ If you're using AltSidesHelper for the first time, visit the setup page to get u
 
 Verbose logging can be enabled if you're having issues, but if you're unable to resolve them contact Luna (the main developer of the mod) via the [Celeste Discord](https://discord.gg/6qjaePQ), or just ask around for help.
 
-# Setting up AltSidesHelper
+## Setting up AltSidesHelper
 
 To use any of AltSidesHelper's customizations, you'll need to add extra metadata to your map stored in YAML files next to your map.
 
@@ -43,7 +43,7 @@ The field `CopyEndScreenData` can be set, and defaults to `true`. When on, the a
 
 `CopyTitle` can be set, and defaults to `true`. When on, the alt-side will use the title of the A-Side. If this is disabled, you will need to set the title seperately using a language file like normal.
 
-# Using AltSidesHelper Entities
+## Using AltSidesHelper Entities
 
 An alt-side that has its UnlockMode set to triggered must be unlocked using either the Alt-side Unlock Trigger or an Alt-side Cassette. The Unlock Trigger unlocks it upon being entered, and the cassette unlocks it when collected.
 
@@ -53,7 +53,7 @@ Both have the attribute "Alt Side To Unlock". Put in the ID of the map to be unl
  - Unlock Text: A comma-separated list of dialog keys for captions to be displayed in the unlock cutscene. `leppa_AltSidesHelper_dside_unlocked` ("D-Side Unlocked") by default. `OVERWORLD_REMIX_UNLOCKED` for vanilla text ("B-Side unlocked").
  - Menu Sprite: The image to be displayed in the unlock cutscene. `collectables/leppa/AltSidesHelper/dside_cassette` by default. `collectables/cassette` for the vanilla sprite.
 
-# Enabling Verbose Logging
+## Enabling Verbose Logging
 
 To enable verbose logging, open modsettings-Everest.celeste in your saves folder, and replace the line beginning with `LogLevels` with:
 
