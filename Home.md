@@ -2,7 +2,7 @@
 
 The aim of this wiki is to document entities, triggers, behaviour and setup of all current Celeste Helper Mods. Information is organised into categories for each helper, or if the content of one is small enough it simply gets placed on a single page under the General category. 
 
-ℹ️ If you're looking for information relating to setting up mods, head over to the [Everest Wiki](https://github.com/EverestAPI/Resources/wiki) instead.
+ℹ️ If you're looking for information relating to creating or setting up mods, head over to the [Everest Wiki](https://github.com/EverestAPI/Resources/wiki) instead.
 
 ## Helper Developers
 
