@@ -1,0 +1,120 @@
+## Gameplay Elements
+
+### Multi-Node Moving Platforms
+
+Moving platforms as found in chapters 3 and 4, except they can have more than 2 positions, and have more settings (speed, if they should loop or go back and forth, etc.) They can also be flag-activated: they won't move if a session flag is not active.
+
+### Multi-Node Bumpers
+
+Bumpers that can move between more than 2 nodes, with the same options as multi-node moving platforms.
+
+### Rotating Bumpers
+
+Bumpers that rotate around a point. They can also attach to the object they rotate around, and move along with it.
+
+### Flag Touch Switches and Flag Switch Gates
+
+Touch switches that activate a flag, and switch gates that listen to a flag. Check further in this readme for more details on their usage. You can also customize the delays for the flag switch gate, customize sounds, or make the gates come back to their initial position. Note that those have a lot of options, but the default values match vanilla, so you just have to adjust "Flag" as needed if you don't need much customization.
+
+#### Moving Flag Touch Switches (requires Outback Helper)
+
+A mix of the above with moving touch switches from Outback Helper!
+
+#### Shatter Flag Switch Gates (requires Vortex Helper)
+
+A flag switch gate that explodes into debris when triggered, instead of moving to another position. Check Vortex Helper if you need a version that works with vanilla touch switches.
+
+### Kevin Barrier
+
+A barrier blocking Kevins, but letting everything else go through.
+
+### Respawning Jellyfish
+
+Jellyfish that respawns at its initial position after a small delay once it is destroyed (squished, destroyed by a seeker barrier, or fallen off-screen).
+
+### Static Puffer
+
+Just like a normal puffer fish, except it doesn't wave around randomly.
+
+### Sideways Moving Platforms
+
+Like multi-node moving platforms, except facing left or right! The player can go through one side, and grab / climb / wall jump on the other side.
+
+### No Dash Refill Springs
+
+Springs that don't give your dash back when you use them.
+
+## Solids
+
+### One-Way Invisible Barriers
+
+Barriers that you can only cross left to right, or right to left. As opposed to sideways jumpthrus, you cannot climb on them, or walljump off them.
+
+### Upside-Down and Sideways Jumpthroughs
+
+Platforms you can only cross in one direction (left to right, right to left, or up to down). The helper also comes with Floaty Space Blocks that support Sideways Jumpthroughs attached to them. For example, those will sink when the player grabs a jumpthrough attached to it, and they will move if the player dashes into the jumpthrough.
+
+### Flag Exit Blocks
+
+Exit blocks that only appear when a flag is enabled. You can also make them appear or disappear while Madeline is in the room.
+
+
+## Decorative and Tutorial
+
+### Custom Tutorials with No Bird
+
+Like the Custom Bird Tutorial from Everest... but without the bird, just with the bubble. You can use it with a decal to make something else "talk" for example. You can also remove the pointer and turn the bubble into a rectangle! Can be used with Custom Tutorial Bird Triggers to show or hide the bubble.
+
+### Hint Decals
+
+Decals that only show up when a given button is held (by default H on keyboard, Right Shoulder on controller). Intended for optional hints for a puzzle. The helper also comes with a Custom Tutorial Bird preset to tell the player about the button.
+
+### Glass Exit Blocks
+
+A glass block that fades in when you get out of its hitbox, like vanilla exit blocks. Only works in combination with customizable glass blocks from this helper.
+
+### Temple Eye tracking Madeline
+
+A temple eye that follows Madeline instead of Theo.
+
+### Lit Blue Torch
+
+A blue torch (as found in Mirror Temple), except it starts out already lit... and that's it.
+
+## Collectables
+
+### Multi-Room Strawberry Seeds
+
+Strawberry seeds that don't pop when you touch the ground (you keep them even if you die, like keys), and can be carried across multiple rooms. They will form a strawberry if you collect them all and reach the room where the strawberry is.
+
+### Strawberry Seeds not popping on ground
+
+Work exactly like strawberry seeds, except you don't lose them when standing on ground. You will still lose them if you die or change rooms: if you don't want this, use multi-room strawberry seeds instead (see above).
+
+## Hazards
+
+### Grouped Trigger Spikes
+
+Trigger spikes that all come out at the same time once the player leaves the group.
+
+### Core Mode Spikes
+
+Spikes that change textures depending on core mode. By default those spikes look like "cliffside" ones that turn red when the core mode is hot, but those are reskinnable like vanilla ones.
+
+### Sideways Lava
+
+Lava that comes from the sides of the screen (either from the left, from the right, or both, like sandwich lava).
+
+## NPCs
+
+### More Custom NPC
+
+Custom NPCs from Everest, but you can add 2 nodes to define the zone in which they can be interacted with. You can also pick to only play some frames of the chosen animation: this is mainly useful for vanilla NPCs. This also comes with presets for Granny, Oshiro and Theo, and the Badeline boss you can directly use in Ahorn!
+
+### Custom NPC with XML
+
+This is useful if you want to make a custom NPC with more complex animations (varying frame rates or randomized animations). If you give it no dialogue, you can use it as an "XML decal", without a speech bubble.
+
+### Badeline Sprite
+
+A standing or floating Badeline NPC you can place in your map. Couple it with an invisible custom NPC and you'll get an interactable Badeline NPC with hair.
