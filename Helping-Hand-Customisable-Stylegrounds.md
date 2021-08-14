@@ -1,0 +1,30 @@
+## Custom Planets
+
+Much like the Planets styleground, but allowing to make planets scroll and be animated. Multiple examples of custom planets directories can be found in the mod zip, in Graphics/Atlases/Gameplay/MaxHelpingHand/customplanets.
+
+## Custom Stars effect
+
+Much like the vanilla Stars styleground, except you can use your own sprites for the stars.
+
+## Snow with Custom Colors
+
+This is the "snowBg" and "snowFg" effect, except you can customize the snow colors.
+
+## Blackhole with Custom Colors
+
+Just like the vanilla blackhole effect, except you can change all the colors, and set its opacity! You can also make it fade between different colors over time.
+
+ℹ️ If you have multiple blackhole effects and want to change the strength of all of them, you can use the "Black Hole Strength (All Black Holes)" trigger provided with this helper.
+
+## Northern Lights with Custom Colors
+
+Northern lights, but with customizable colors for the lights and background. You can also remove the gradient background and only keep the lights.
+
+## Heat Wave not affecting color grade
+
+Same as the vanilla Heat Wave effect, except it does not change the color grade, allowing you to set your own color grade instead.
+
+## All Side Tentacles
+
+A version of the Tentacles effect that reacts to the player position when placed on the left or on the top of the screen (as opposed to only right and bottom like vanilla).
+
