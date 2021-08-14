@@ -105,6 +105,32 @@ Spikes that change textures depending on core mode. By default those spikes look
 
 Lava that comes from the sides of the screen (either from the left, from the right, or both, like sandwich lava).
 
+## Controllers
+
+### Horizontal Room Wrap Controller
+
+Drop this controller in a room, and Madeline will reappear on the left if she goes off-screen on the right! For this to work, be sure to lock the camera horizontally by using a Camera Target Trigger with lerp = 1 and X Only enabled. Pulled from Celsius by 0x0ade.
+
+### Rainbow Spinner Color Controller
+
+A controller that changes the color gradient of all rainbow spinners in the room. If you want to only change the color of some spinners in the room, you can also do that by putting a Rainbow Spinner Color Area Controller over the spinners you want to recolor! Those have "flag" versions, so you can have different sets of colors depending on whether a session flag is active or not.
+
+### Seeker Barrier Color Controller
+
+A controller that changes the background color and/or particle color and direction of all seeker barriers in the room.
+
+### Parallax Fade Out Controller
+
+If this controller is present in a room, the parallax stylegrounds that are set to "fade in" will fade out as well in this room.
+
+### Flag Logic Gate
+
+This is a controller (invisible on the map) that allows you to calculate a flag based on other flags (for example flag1 = flag2 AND flag3). Useful for advanced setups.
+
+### Set Flag On Spawn Controller
+
+This controller can set or unset a flag (or multiple of them) when the player enters the room it is in, or respawns in it. This is useful in (rare) cases where resetting a flag on respawn is necessary, and a flag trigger doesn't set the flag early enough after respawn.
+
 ## NPCs
 
 ### More Custom NPC
