@@ -1,9 +1,9 @@
-# Collab Utils 2 Documentation
+# What is [CollabUtils2](https://gamebanana.com/mods/53704)?
 
 The collab utils have a few entities that come in handy when making a collab, or any map with a similar structure, with hubs giving access to maps.
 But they also come with some _extra behavior_ that requires you to follow a certain structure to make everything work as intended.
 
-This wiki will explain you how to set up that structure and how the entities work. **Please read it before asking questions!** Maybe the answers are in there. :sweat_smile:
+This wiki will explain you how to set up that structure and how the entities work. **Please read it before asking questions!** Maybe the answers are in there.
 
 If anything is wrong or unclear, yell at max480 (max480#4596 on [the Celeste Discord](https://discord.gg/celeste)) about that.
 
