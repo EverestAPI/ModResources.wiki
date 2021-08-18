@@ -16,6 +16,15 @@ Bumpers that rotate around a point. They can also attach to the object they rota
 
 Touch switches that activate a flag, and switch gates that listen to a flag. Check further in this readme for more details on their usage. You can also customize the delays for the flag switch gate, customize sounds, or make the gates come back to their initial position. Note that those have a lot of options, but the default values match vanilla, so you just have to adjust "Flag" as needed if you don't need much customization.
 
+  - When used alone, flag touch switches can be used to activate a flag when you collect all the switches in a group. _This allows, for example, to open a gate from [Pandora's Box](https://gamebanana.com/gamefiles/9518) with touch switches._
+  - When used alone, flag switch gates can be opened by activating a flag. _This allows, for example, to open a switch gate with a lever from [Pandora's Box](https://gamebanana.com/gamefiles/9518)._
+  - When used together, flag touch switches and flag switch gates can be used to:
+    - have multiple groups on a single screen: give them different flags (w/ different colors, icons coming soon)
+    - have a group scattered on multiple screens: give the same flag to a switch in another room and it will belong to the same group. _If you do this, remember that non persistent switches get disabled when you leave the room they're in._
+    - have persistent touch switches (touch switches that stay collected even if you die / change screens and didn't collect the whole group)
+    - have a mix of persistent and non-persistent switch gates
+    - _if all touch switches or all switch gates are persistent_, the flag associated to them will activate once you complete the group, so you can use it
+
 #### Moving Flag Touch Switches (requires Outback Helper)
 
 A mix of the above with moving touch switches from Outback Helper!
