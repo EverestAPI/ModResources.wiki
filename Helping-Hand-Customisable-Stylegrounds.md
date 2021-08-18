@@ -1,3 +1,17 @@
+# Table of Contents
+<details>
+<summary>Click to expand Table of Contents</summary>
+
+  * [Custom Planets](#custom-planets)
+  * [Custom Stars effect](#custom-stars-effect)
+  * [Snow with Custom Colors](#snow-with-custom-colors)
+  * [Blackhole with Custom Colors](#blackhole-with-custom-colors)
+  * [Northern Lights with Custom Colors](#northern-lights-with-custom-colors)
+  * [Heat Wave not affecting color grade](#heat-wave-not-affecting-color-grade)
+  * [All Side Tentacles](#all-side-tentacles)
+
+</details>
+
 ## Custom Planets
 
 Much like the Planets styleground, but allowing to make planets scroll and be animated. Multiple examples of custom planets directories can be found in the mod zip, in Graphics/Atlases/Gameplay/MaxHelpingHand/customplanets.
