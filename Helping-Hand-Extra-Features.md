@@ -1,3 +1,13 @@
+# Table of Contents
+<details>
+<summary>Click to expand Table of Contents</summary>
+
+  * [Animated Parallax Stylegrounds](#animated-parallax-stylegrounds)
+  * [Reskinning Strawberries in Menus](#reskinning-strawberries-in-menus)
+  * [Custom Wipes](#custom-wipes)
+
+</details>
+
 This page lists all features from max480's Helping Hand that are not entities, triggers or effects.
 
 ## Animated Parallax Stylegrounds
