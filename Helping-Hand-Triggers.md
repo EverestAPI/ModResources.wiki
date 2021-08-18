@@ -19,7 +19,7 @@
   * [Pause Badeline Bosses](#pause-badeline-bosses)
   * [Disable Ice Physics](#disable-ice-physice)
   * [Activate Timed Touch Switches Timer](#activate-timed-touch-switches-timer)
-* [Audio]
+* [Audio](#audio)
   * [Persistent Music Fade](#persistent-music-fade)
   * [Speed-Bades Music Param](#speed-based-music-param)
   * [Ambience Volume](#ambience-volume)
