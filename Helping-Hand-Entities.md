@@ -1,3 +1,51 @@
+# Table of Contents
+
+<details>
+<summary>Click to expand Table of Contents</summary>
+
+  * [Gameplay Elements](#gameplay-elements)
+	 * [Multi-Node Moving Platforms](#multi-node-moving-platforms)
+	 * [Multi-Node Bumpers](#multi-node-bumpers)
+	 * [Rotating Bumpers](#rotating-bumpers)
+	 * [Flag Touch Switches and Flag Switch Gates](#flag-touch-switches-and-flag-switch-gates)
+		* [Moving Flag Touch Switches (requires Outback Helper)](#moving-flag-touch-switches-requires-outback-helper)
+		* [Shatter Flag Switch Gates (requires Vortex Helper)](#shatter-flag-switch-gates-requires-vortex-helper)
+	 * [Kevin Barrier](#kevin-barrier)
+	 * [Respawning Jellyfish](#respawning-jellyfish)
+	 * [Static Puffer](#static-puffer)
+	 * [Sideways Moving Platforms](#sideways-moving-platforms)
+	 * [No Dash Refill Springs](#no-dash-refill-springs)
+  * [Solids](#solids)
+	 * [One-Way Invisible Barriers](#one-way-invisible-barriers)
+	 * [Upside-Down and Sideways Jumpthroughs](#upside-down-and-sideways-jumpthroughs)
+	 * [Flag Exit Blocks](#flag-exit-blocks)
+  * [Decorative and Tutorial](#decorative-and-tutorial)
+	 * [Custom Tutorials with No Bird](#custom-tutorials-with-no-bird)
+	 * [Hint Decals](#hint-decals)
+	 * [Glass Exit Blocks](#glass-exit-blocks)
+	 * [Temple Eye tracking Madeline](#temple-eye-tracking-madeline)
+	 * [Lit Blue Torch](#lit-blue-torch)
+  * [Collectables](#collectables)
+	 * [Multi-Room Strawberry Seeds](#multi-room-strawberry-seeds)
+	 * [Strawberry Seeds not popping on ground](#strawberry-seeds-not-popping-on-ground)
+  * [Hazards](#hazards)
+	 * [Grouped Trigger Spikes](#grouped-trigger-spikes)
+	 * [Core Mode Spikes](#core-mode-spikes)
+	 * [Sideways Lava](#sideways-lava)
+  * [Controllers](#controllers)
+	 * [Horizontal Room Wrap Controller](#horizontal-room-wrap-controller)
+	 * [Rainbow Spinner Color Controller](#rainbow-spinner-color-controller)
+	 * [Seeker Barrier Color Controller](#seeker-barrier-color-controller)
+	 * [Parallax Fade Out Controller](#parallax-fade-out-controller)
+	 * [Flag Logic Gate](#flag-logic-gate)
+	 * [Set Flag On Spawn Controller](#set-flag-on-spawn-controller)
+  * [NPCs](#npcs)
+	 * [More Custom NPC](#more-custom-npc)
+	 * [Custom NPC with XML](#custom-npc-with-xml)
+	 * [Badeline Sprite](#badeline-sprite)
+
+</details>
+
 ## Gameplay Elements
 
 ### Multi-Node Moving Platforms
