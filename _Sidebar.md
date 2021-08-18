@@ -24,3 +24,4 @@
 [Helping Hand Customisable Entities](Helping-Hand-Customisable-Entities)  
 [Helping Hand Triggers](Helping-Hand-Triggers)  
 [Helping Hand Customisable Stylegrounds](Helping-Hand-Customisable-Stylegrounds)  
+[Helping Hand Extra Features](Helping-Hand-Extra-Features)  
