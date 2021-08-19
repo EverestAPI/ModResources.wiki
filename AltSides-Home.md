@@ -12,7 +12,7 @@ To use any of AltSidesHelper's customizations, you'll need to add extra metadata
 
 Similar to Everest's `{map name}.meta.yaml`, you'll need to create a `{map name}.altsideshelper.meta.yaml` for every map you want to customize, or add as an alt-side.
 
-### Notes for alt-side maps
+### Notes for Alt-Side Maps
 When making an alt-side, save it as a `.bin` as usual. The map file must not end in `-B`, `-C`, `-H`, or `-X`, or otherwise be recognized as a B-Side or C-Side by Everest - that *will* produce crashes. Ensure that the map is sorted last alphabetically, such as by appending `Z-` or `99-` to the start - not doing so can mess up your campaign's overworld (sorry!).
 
 ### For the A-Side
@@ -24,6 +24,7 @@ Sides:
   ShowHeartPoem: true
 - Map: "examplemodder/ExampleMod/ExampleMap-D"
   Preset: "d-side"
+  UnlockMode: "consecutively"
   ShowBerriesAsGolden: true
 ```
 This file would modify the A-Side's heart to show no text when collected, and add the map `examplemodder/ExampleMod/ExampleMap-D.bin` as a D-Side (using AltSidesHelper's D-Side assets) that shows it's berries as golden berries on the chapter panel.
