@@ -80,10 +80,10 @@ The texture to be used for the crystal heart in the journal, in the Journal atla
 # In-Game
 
 ## HeartColour 
-The colour of the text and lines in the heart poem, and the heart's particles and light, specified as a hex value. (`8cc7fa`, `ff668a`, `fffc24`, `ffffff`)
+The colour of the text and lines in the heart poem, and the heart's particles and light, specified as a hex value. (`8cc7fa` for a blue heart, `ff668a` for a red heart, `fffc24` for a yellow heart, and `ffffff` for a white heart.)
 
 ## InWorldHeartIcon
-The textures to be used for the crystal heart entity. (`collectables/heartGem/0`, `collectables/heartGem/1`, `collectables/heartGem/2`, `collectables/heartGem/3`)
+The textures to be used for the crystal heart entity. (`collectables/heartGem/0` for a blue heart, `collectables/heartGem/1` for a red heart, `collectables/heartGem/2` for a yellow heart, and `collectables/heartGem/3` for a white heart.)
 
 ## ShowHeartPoem
 Whether the crystal heart should show text when collected. (`true`, except in c-side.)
@@ -105,7 +105,7 @@ Determines whether the other full clear options (Heart/CassetteNeededForFullClea
 Whether the player must collect a cassette (vanilla or alt-side) to full clear the map in question. This is especially important for maps that lack a Cassette but you want to be full clear-able. (`true`) by default.
 
 ## HeartNeededForFullClear
-Whether the player must collect a crystal heart to full clear. (`true`)
+Whether the player must collect a crystal heart to full clear. (`true`) by default.
 
 ### EndScreenClearTitle 
 If `CanFullClear` is set to true, this dialog key will be used for the title on the end screen after a full clear. If this is unset, or set to nothing, it won't be modified. (`AREACOMPLETE_NORMAL_FULLCLEAR`, `leppa_AltSidesHelper_areacomplete_fullclear_bside`, `leppa_AltSidesHelper_areacomplete_fullclear_cside`, `leppa_AltSidesHelper_areacomplete_fullclear_dside`)
@@ -114,7 +114,7 @@ If `CanFullClear` is set to true, this dialog key will be used for the title on 
 These options are experimental. They should be fully functional, but have not been as tested as other options and may have bugs or performance issues. Please report any you find!
 
 ## AddCassetteIcon
-For alt-sides unlocked by custom cassettes. Enabling this option will add the icon specified in `JournalCassetteIcon` to both the journal entry for the A-Side and the file select screen. `false` by default.
+For Alt-Sides unlocked by custom cassettes. Enabling this option will add the icon specified in `JournalCassetteIcon` to both the journal entry for the A-Side and the file select screen. `false` by default.
 
 ## JournalCassetteIcon
-For alt-sides unlocked by custom cassettes. A texture in the journal atlas to be added to the journal and file select screen. (`cassette`, `cassette`, `cassette`, `leppa/AltSidesHelper/cassetteD`.)
+For alt-sides unlocked by custom cassettes. A texture in the journal atlas to be added to the journal and file select screen. (`cassette` for the vanilla cassette, `leppa/AltSidesHelper/cassetteD` for a D-Side cassette.)
