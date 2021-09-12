@@ -54,7 +54,9 @@ Like regular Swap Blocks and Kevins, except you can change all their textures. Y
 
 ### Customizable Glass Blocks
 
-Glass Blocks with customizable background color and star colors. Default values try to replicate the colors seen on early Farewell screenshots. When using those, you should place a Customizable Glass Block Controller in the room, as this is the one allowing you to set the colors.
+Glass Blocks with customizable background color and star colors. Default values try to replicate the colors seen on early Farewell screenshots. When using those, you should place a controller in the room, as the controller is what renders the contents of the blocks:
+- a **Customizable Glass Block Controller** allows you to give the same colors to all glass blocks, and has a "persistent" option to make those colors stay in the whole map without putting a controller in each room.
+- **Customizable Glass Block Area Controllers** allow you to have multiple colors in the same room. To do that, put each controller over the glass blocks it should affect. _Do not use a Customizable Glass Block Controller in combination with those!_
 
 ### Custom Summit Checkpoints
 
