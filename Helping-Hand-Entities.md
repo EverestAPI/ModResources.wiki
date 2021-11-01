@@ -10,6 +10,7 @@
 	 * [Flag Touch Switches and Flag Switch Gates](#flag-touch-switches-and-flag-switch-gates)
 		* [Moving Flag Touch Switches (requires Outback Helper)](#moving-flag-touch-switches-requires-outback-helper)
 		* [Shatter Flag Switch Gates (requires Vortex Helper)](#shatter-flag-switch-gates-requires-vortex-helper)
+		* [Multi-Node Flag Switch Gates](#multi-node-flag-switch-gates)
 	 * [Kevin Barrier](#kevin-barrier)
 	 * [Respawning Jellyfish](#respawning-jellyfish)
 	 * [Static Puffer](#static-puffer)
