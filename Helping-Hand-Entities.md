@@ -81,6 +81,10 @@ A mix of the above with moving touch switches from Outback Helper!
 
 A flag switch gate that explodes into debris when triggered, instead of moving to another position. Check Vortex Helper if you need a version that works with vanilla touch switches.
 
+#### Multi-Node Flag Switch Gates
+
+A flag switch gate that has more than 2 positions, and is controlled by multiple flags. You can move the gate to one of the positions by activating one of the flags, in order or not depending on the options you set.
+
 ### Kevin Barrier
 
 A barrier blocking Kevins, but letting everything else go through.
