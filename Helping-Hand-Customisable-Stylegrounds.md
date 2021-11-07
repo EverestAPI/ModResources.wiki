@@ -26,7 +26,7 @@ This is the "snowBg" and "snowFg" effect, except you can customize the snow colo
 
 ## Blackhole with Custom Colors
 
-Just like the vanilla blackhole effect, except you can change all the colors, and set its opacity! You can also make it fade between different colors over time.
+Just like the vanilla blackhole effect, except you can change all the colors, and set its opacity! You can also make it fade between different colors over time, and choose if it is affected by wind or not.
 
 ℹ️ If you have multiple blackhole effects and want to change the strength of all of them, you can use the "Black Hole Strength (All Black Holes)" trigger provided with this helper.
 
