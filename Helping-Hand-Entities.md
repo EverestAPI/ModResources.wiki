@@ -134,7 +134,7 @@ Decals that only show up when a given button is held (by default H on keyboard, 
 
 ### Hints Flag Controller
 
-Sets a flag when the Hint button is held (by default H on keyboard, Right Shoulder on controller). This is the same button as the one used by Hint Decals. This can be used to trigger other arbitrary entities.
+Sets a flag when the Hint button is held (by default H on keyboard, Right Shoulder on controller), and unsets it when the button is not held anymore. This is the same button as the one used by Hint Decals. This can be used to trigger other arbitrary entities.
 
 ### Glass Exit Blocks
 
