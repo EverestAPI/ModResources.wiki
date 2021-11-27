@@ -23,6 +23,7 @@
   * [Decorative and Tutorial](#decorative-and-tutorial)
 	 * [Custom Tutorials with No Bird](#custom-tutorials-with-no-bird)
 	 * [Hint Decals](#hint-decals)
+	 * [Hints Flag Controller](#hints-flag-controller)
 	 * [Glass Exit Blocks](#glass-exit-blocks)
 	 * [Temple Eye tracking Madeline](#temple-eye-tracking-madeline)
 	 * [Lit Blue Torch](#lit-blue-torch)
@@ -130,6 +131,10 @@ Like the Custom Bird Tutorial from Everest... but without the bird, just with th
 ### Hint Decals
 
 Decals that only show up when a given button is held (by default H on keyboard, Right Shoulder on controller). Intended for optional hints for a puzzle. The helper also comes with a Custom Tutorial Bird preset to tell the player about the button.
+
+### Hints Flag Controller
+
+Sets a flag when the Hint button is held (by default H on keyboard, Right Shoulder on controller). This is the same button as the one used by Hint Decals. This can be used to trigger other arbitrary entities.
 
 ### Glass Exit Blocks
 
