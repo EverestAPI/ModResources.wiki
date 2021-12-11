@@ -15,6 +15,7 @@
 	 * [Respawning Jellyfish](#respawning-jellyfish)
 	 * [Static Puffer](#static-puffer)
 	 * [Sideways Moving Platforms](#sideways-moving-platforms)
+	 * [Upside-Down Moving Platforms](#upside-down-moving-platforms)
 	 * [No Dash Refill Springs](#no-dash-refill-springs)
   * [Solids](#solids)
 	 * [One-Way Invisible Barriers](#one-way-invisible-barriers)
@@ -102,6 +103,10 @@ Just like a normal puffer fish, except it doesn't wave around randomly.
 ### Sideways Moving Platforms
 
 Like multi-node moving platforms, except facing left or right! The player can go through one side, and grab / climb / wall jump on the other side.
+
+### Upside-Down Moving Platforms
+
+Like multi-node moving platforms, except upside-down. The player can fall through it, but not get back above it, and they can get squished by it.
 
 ### No Dash Refill Springs
 
