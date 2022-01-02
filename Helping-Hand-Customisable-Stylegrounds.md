@@ -20,6 +20,10 @@ Much like the Planets styleground, but allowing to make planets scroll and be an
 
 Much like the vanilla Stars styleground, except you can use your own sprites for the stars.
 
+## Custom Starfield effect
+
+Much like the vanilla Starfield styleground, except you can customize the stars' sprites, colors and alphas. You can define multiple sprite folders/colors/alphas, in which case one of them will be picked randomly or successively.
+
 ## Snow with Custom Colors
 
 This is the "snowBg" and "snowFg" effect, except you can customize the snow colors.
