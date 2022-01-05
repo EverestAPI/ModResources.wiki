@@ -50,7 +50,7 @@ Star track/rotate spinners from chapter 9, except you can change their textures 
 
 ### Reskinnable Swap Block and Reskinnable Kevin
 
-Like regular Swap Blocks and Kevins, except you can change all their textures. You can also change the sounds of the swap block!
+Like regular Swap Blocks and Kevins, except you can change all their textures. You can also change their sounds!
 
 ### Customizable Glass Blocks
 
