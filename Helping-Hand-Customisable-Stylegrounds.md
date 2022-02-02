@@ -26,7 +26,7 @@ Much like the vanilla Starfield styleground, except you can customize the stars'
 
 ## Snow with Custom Colors
 
-This is the "snowBg" and "snowFg" effect, except you can customize the snow colors.
+This is the "snowBg" and "snowFg" effect, except you can customize the snow colors. You can also change the speed of the snowflakes.
 
 ## Blackhole with Custom Colors
 
