@@ -8,6 +8,7 @@
   * [Customizable Refill](#customizable-refill)
   * [Secret Berry](#secret-berry)
   * [Golden Strawberry with Custom Conditions](#golden-strawberry-with-custom-conditions)
+  * [Flag Badeline Chaser](#flag-badeline-chaser)
 * [Visual](#visual)
   * [Reskinnable Star Track/Rotate Spinner](#reskinnable-star-track-and-rotate-spinner)
   * [Reskinnable Swap Blocks and Reskinnable Kevins](#reskinnable-swap-blocks-and-reskinnable-kevins)
@@ -41,6 +42,10 @@ Allows you to make your own "secret" berry with custom sprites, sounds and parti
 ### Golden Strawberry with Custom Conditions
 
 A golden berry that can appear even if the player didn't finish the map, didn't unlock C-sides yet and/or died if you want it to.
+
+### Flag Badeline Chaser
+
+A Badeline chaser that will not start until a flag is set, and that will vanish if this flag is unset.
 
 ## Visual
 
