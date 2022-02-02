@@ -45,7 +45,7 @@ A golden berry that can appear even if the player didn't finish the map, didn't 
 
 ### Flag Badeline Chaser
 
-A Badeline chaser that will not start until a flag is set, and that will vanish if this flag is unset.
+A Badeline chaser that will not start until a session flag is set, and that will vanish if this flag is unset.
 
 ## Visual
 
