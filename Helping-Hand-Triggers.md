@@ -8,6 +8,7 @@
   * [Gradient Dust](#gradient-dust)
   * [Madeline Silhouette](#madeline-silhouette)
   * [Madeline Ponytail](#madeline-ponytail)
+  * [Set Bloom Base Trigger, Set Bloom Strength Trigger and Set Darkness Alpha Trigger](#set-bloom-base-trigger-set-bloom-strength-trigger-and-set-darkness-alpha-trigger)
 * [Camera](#camera)
   * [Camera Catchup Speed](#camera-catchup-speed)
   * [Flag-Toggled Camera](#flag-toggled-camera)
