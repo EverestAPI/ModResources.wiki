@@ -48,6 +48,10 @@ A trigger turning Madeline into a ghost playback. Madeline's color will match he
 
 A trigger turning on another skin for Madeline, changing her hair color and appearance to look more like a ponytail.
 
+### Set Bloom Base Trigger, Set Bloom Strength Trigger and Set Darkness Alpha Trigger
+
+Those 3 triggers simply set the values of bloom base, bloom strength and darkness alpha when Madeline enters them.
+
 ## Camera
 
 ### Camera Catchup Speed
