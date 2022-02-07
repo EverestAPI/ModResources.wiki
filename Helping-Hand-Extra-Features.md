@@ -21,6 +21,8 @@ In order to make an animated parallax:
 *   if you want a specific frame rate, specify it in the animation name by adding `XXfps` at the end of it: `mySlowBackground3fps00.png`, `mySlowBackground3fps01.png`... If you don't, the default frame rate will be 12fps (same as for decals). The frame rate does not have to be an integer: `myVerySlowBackground0.5fps00.png` will display at 0.5 frames per second (1 frame every 2 seconds).
 *   then, set up one of the frames as a parallax styleground in Ahorn as you would for a regular parallax.
 
+Those steps also work with **Sine Parallax Stylegrounds** from [Flaglines And Such](https://gamebanana.com/mods/53762), if you want your animated stylegrounds to oscillate as well.
+
 ## HD Parallax Stylegrounds
 
 This allows you to have a parallax styleground that renders in high resolution (1920x1080) instead of in-game resolution (320x180).
