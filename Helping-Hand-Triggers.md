@@ -22,7 +22,8 @@
   * [Activate Timed Touch Switches Timer](#activate-timed-touch-switches-timer)
 * [Audio](#audio)
   * [Persistent Music Fade](#persistent-music-fade)
-  * [Speed-Bades Music Param](#speed-based-music-param)
+  * [Flag-Toggled Music Fade](#flag-toggled-music-fade)
+  * [Speed-Based Music Param](#speed-based-music-param)
   * [Ambience Volume](#ambience-volume)
 
 </details>
@@ -98,6 +99,10 @@ This will freeze the timer of timed touch switches (from Outback Helper) until y
 ### Persistent Music Fade
 
 Similarly to a music fade trigger, this allows you to make any music parameter fade, but the new value of the parameter will persist even if the player dies or saves & quits.
+
+### Flag-Toggled Music Fade
+
+Works like a music fade trigger, except it can be enabled or disabled using a session flag.
 
 ### Speed-Based Music Param
 
