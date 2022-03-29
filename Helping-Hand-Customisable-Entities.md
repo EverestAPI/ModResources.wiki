@@ -18,6 +18,7 @@
   * [Reskinnable Playback Billboards](#reskinnable-playback-billboards)
   * [Custom Seeker Barrier](#custom-seeker-barriers)
   * [Custom Memorial with Dreaming Option](#custom-memorial-with-dreaming-option)
+  * [Custom Chapter 3 Memo](#custom-chapter-3-memo)
 
 </details>
 
@@ -82,3 +83,7 @@ A seeker barrier which allows you to change the background color and/or particle
 ### Custom Memorial with Dreaming option
 
 This is the Custom Memorial from Everest, but with an extra "dreaming" option allowing you to pick between the "not dreaming" (end of chapter 1) and the "dreaming" (beginning of chapter 2) memorial. The Everest memorial uses the "Dreaming" checkbox in map metadata for this; if using this checkbox doesn't have side-effects, you don't need this.
+
+### Custom Chapter 3 Memo
+
+A customizable version of the memo you find in Oshiro's hotel. You can change the sprite of the paper, and the text displayed on the memo. Note that you can give the sprite the height you want, allowing for shorter or longer text.
