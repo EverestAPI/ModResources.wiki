@@ -40,6 +40,7 @@
 	 * [Rainbow Spinner Color Controller](#rainbow-spinner-color-controller)
 	 * [Seeker Barrier Color Controller](#seeker-barrier-color-controller)
 	 * [Parallax Fade Out Controller](#parallax-fade-out-controller)
+	 * [Parallax Fade Speed Controller](#parallax-fade-speed-controller)
 	 * [Flag Logic Gate](#flag-logic-gate)
 	 * [Set Flag On Spawn Controller](#set-flag-on-spawn-controller)
   * [NPCs](#npcs)
