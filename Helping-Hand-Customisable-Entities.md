@@ -86,4 +86,4 @@ This is the Custom Memorial from Everest, but with an extra "dreaming" option al
 
 ### Custom Chapter 3 Memo
 
-A customizable version of the memo you find in Oshiro's hotel. You can change the sprite of the paper, and the text displayed on the memo. Note that you can give it a paper sprite with a different height if you want, allowing for shorter or longer text.
+A customizable version of the memo you find in Oshiro's hotel. You can change the sprite of the paper, and the text displayed on the memo. You can give it a paper sprite with a different height if you want, allowing for shorter or longer text.
