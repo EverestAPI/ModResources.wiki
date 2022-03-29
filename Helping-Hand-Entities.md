@@ -195,6 +195,10 @@ A controller that changes the background color and/or particle color and directi
 
 If this controller is present in a room, the parallax stylegrounds that are set to "fade in" will fade out as well in this room.
 
+### Parallax Fade Speed Controller
+
+If this controller is present in a room, it will change the speed at which the parallax stylegrounds will fade in or out, allowing you to make them (dis)appear faster or slower.
+
 ### Flag Logic Gate
 
 This is a controller (invisible on the map) that allows you to calculate a flag based on other flags (for example flag1 = flag2 AND flag3). Useful for advanced setups.
