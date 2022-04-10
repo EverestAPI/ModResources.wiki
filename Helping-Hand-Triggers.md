@@ -97,7 +97,7 @@ This will freeze the timer of timed touch switches (from Outback Helper) until y
 
 ### Instant Lava Blocker
 
-This trigger works like Everest's Lava Blocker Trigger. The difference is that it blocks rising lava (as well as Sideways Lava and Custom Rising Lava from Frost Helper) immediately if you spawn inside the trigger. Regular Lava Blocker Triggers wait for you to move before blocking the lava (but the lava does not kill you before you move, it stops slightly before hitting you).
+This trigger works similarly to Everest's Lava Blocker Trigger. The difference is that it blocks rising lava (as well as Sideways Lava and Custom Rising Lava from Frost Helper) immediately if you spawn inside the trigger. Regular Lava Blocker Triggers wait for you to move before blocking the lava (but the lava does not kill you before you move, it stops slightly before hitting you).
 
 ## Audio
 
