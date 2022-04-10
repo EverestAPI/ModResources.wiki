@@ -20,6 +20,7 @@
   * [Pause Badeline Bosses](#pause-badeline-bosses)
   * [Disable Ice Physics](#disable-ice-physice)
   * [Activate Timed Touch Switches Timer](#activate-timed-touch-switches-timer)
+  * [Instant Lava Blocker](#instant-lava-blocker)
 * [Audio](#audio)
   * [Persistent Music Fade](#persistent-music-fade)
   * [Flag-Toggled Music Fade](#flag-toggled-music-fade)
@@ -93,6 +94,10 @@ Makes the ground not slippery even in ice mode.
 ### Activate Timed Touch Switches Timer (requires Outback Helper)
 
 This will freeze the timer of timed touch switches (from Outback Helper) until you hit the trigger, which can be useful if you want to give the player a break before the timer starts.
+
+### Instant Lava Blocker
+
+This trigger works like Everest's Lava Blocker Trigger. The difference is that it blocks rising lava (as well as Sideways Lava and Custom Rising Lava from Frost Helper) immediately if you spawn inside the trigger. Regular Lava Blocker Triggers wait for you to move before blocking the lava (but the lava does not kill you before you move, it stops slightly before hitting you).
 
 ## Audio
 
