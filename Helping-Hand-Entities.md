@@ -16,7 +16,7 @@
 	 * [Static Puffer](#static-puffer)
 	 * [Sideways Moving Platforms](#sideways-moving-platforms)
 	 * [Upside-Down Moving Platforms](#upside-down-moving-platforms)
-	 * [No Dash Refill Springs](#no-dash-refill-springs)
+	 * [No Dash Refill Springs and Custom Dash Refill Springs](#no-dash-refill-springs-and-custom-dash-refill-springs)
   * [Solids](#solids)
 	 * [One-Way Invisible Barriers](#one-way-invisible-barriers)
 	 * [Upside-Down and Sideways Jumpthroughs](#upside-down-and-sideways-jumpthroughs)
@@ -109,9 +109,9 @@ Like multi-node moving platforms, except facing left or right! The player can go
 
 Like multi-node moving platforms, except upside-down. The player can fall through it, but not get back above it, and they can get squished by it.
 
-### No Dash Refill Springs
+### No Dash Refill Springs and Custom Dash Refill Springs
 
-Springs that don't give your dash back when you use them.
+No Dash Refill Springs are springs that don't give your dash back when you use them. Custom Dash Refill Springs are springs that give you (or take away!) a _custom amount_ of dashes when you use them. Both are reskinnable.
 
 ## Solids
 
