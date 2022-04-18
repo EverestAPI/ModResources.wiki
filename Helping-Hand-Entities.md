@@ -47,6 +47,7 @@
 	 * [More Custom NPC](#more-custom-npc)
 	 * [Custom NPC with XML](#custom-npc-with-xml)
 	 * [Badeline Sprite](#badeline-sprite)
+	 * [Madeline Sprite](#madeline-sprite)
 
 </details>
 
@@ -221,3 +222,7 @@ This is useful if you want to make a custom NPC with more complex animations (va
 ### Badeline Sprite
 
 A standing or floating Badeline NPC you can place in your map. Couple it with an invisible custom NPC and you'll get an interactable Badeline NPC with hair.
+
+### Madeline Sprite
+
+A standing Madeline NPC you can place in your map. Couple it with an invisible custom NPC and you'll get an interactable Madeline NPC with hair, that will respect hair color mods and player skins. You can set the amount of dashes (to determine the hair color) and whether she has a backpack or not.
