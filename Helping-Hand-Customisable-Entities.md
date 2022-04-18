@@ -30,7 +30,7 @@ Sandwich lava with customizable direction, speed, gap and colors. You can also c
 
 ### Customizable Crumble Blocks
 
-Crumble blocks that don't respawn after they crumbled, or that respawn after a custom delay. They can also be grouped, so that crumble platforms next to each other crumble together. You can also reskin the outline that appears while they are respawning.
+Crumble blocks that don't respawn after they crumbled, or that respawn after a custom delay. They can also be grouped, so that crumble platforms next to each other crumble together. You can also reskin the outline that appears while they are respawning. They can be made to set a flag when they crumble, in order to trigger other actions based on that.
 
 ### Customizable Refill
 
