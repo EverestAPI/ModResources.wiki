@@ -17,6 +17,7 @@
 	 * [Sideways Moving Platforms](#sideways-moving-platforms)
 	 * [Upside-Down Moving Platforms](#upside-down-moving-platforms)
 	 * [No Dash Refill Springs and Custom Dash Refill Springs](#no-dash-refill-springs-and-custom-dash-refill-springs)
+	 * [Spinner Breaking Balls](#spinner-breaking-balls)
   * [Solids](#solids)
 	 * [One-Way Invisible Barriers](#one-way-invisible-barriers)
 	 * [Upside-Down and Sideways Jumpthroughs](#upside-down-and-sideways-jumpthroughs)
@@ -114,6 +115,12 @@ Like multi-node moving platforms, except upside-down. The player can fall throug
 
 No Dash Refill Springs are springs that don't give your dash back when you use them. Custom Dash Refill Springs are springs that give you (or take away!) a _custom amount_ of dashes when you use them. Both are reskinnable.
 
+### Spinner Breaking Balls
+
+Balls that explode when touching crystal spinners of the color you specify, breaking the spinner they touched and all the spinners connected to it. They have the same physics as Theo crystals.
+
+_This entity was done as a request in June 2020, but was never put into use and had no sprite made for it. As such, the entity is provided with a placeholder sprite, and you should replace it with your own. If you are interested in making a proper default sprite, let max480 know!_
+
 ## Solids
 
 ### One-Way Invisible Barriers
@@ -127,7 +134,6 @@ Platforms you can only cross in one direction (left to right, right to left, or 
 ### Flag Exit Blocks
 
 Exit blocks that only appear when a flag is enabled. You can also make them appear or disappear while Madeline is in the room.
-
 
 ## Decorative and Tutorial
 
