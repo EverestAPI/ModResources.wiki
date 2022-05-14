@@ -70,7 +70,7 @@ Summit checkpoints that can display more than just numbers. You can have minuses
 
 ### Reskinnable Floating Debris
 
-Reskinnable version of the decorative floating debris found in Farewell.
+Reskinnable version of the decorative floating debris found in Farewell. You can also disable their interactions with the player.
 
 ### Reskinnable Playback Billboards
 
