@@ -19,6 +19,7 @@
   * [Custom Seeker Barrier](#custom-seeker-barriers)
   * [Custom Memorial with Dreaming Option](#custom-memorial-with-dreaming-option)
   * [Custom Chapter 3 Memo](#custom-chapter-3-memo)
+  * [Reskinnable Crystal Heart](#reskinnable-crystal-heart)
 
 </details>
 
@@ -87,3 +88,7 @@ This is the Custom Memorial from Everest, but with an extra "dreaming" option al
 ### Custom Chapter 3 Memo
 
 A customizable version of the memo you find in Oshiro's hotel. You can change the sprite of the paper, and the text displayed on the memo. You can give it a paper sprite with a different height if you want, allowing for shorter or longer text.
+
+### Reskinnable Crystal Heart
+
+A crystal heart that can use any sprite from Sprites.xml: that means you are able to use any of the vanilla colors, or use your own sprites by creating a custom Sprites.xml for your map. You can also disable "ghost" sprites (so that the heart looks the same no matter if collected or not), change the particle colors, or make the heart set a session flag when collected.
