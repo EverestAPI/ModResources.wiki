@@ -69,7 +69,7 @@ Glass Blocks with customizable background color and star colors. Default values 
 
 Summit checkpoints that can display more than just numbers. You can have minuses, question marks, or make your own digits! You can also completely reskin the checkpoint, and change the confetti colors.
 
-The "Group Flag" option allows you to group multiple summit checkpoints: give them the same flag, and enabling one of them will trigger all checkpoints in the group. This also sets a session flag, so you can trigger other entities when the player triggers the checkpoint using this flag.
+The "Group Flag" option allows you to group multiple summit checkpoints: give them the same flag, and when the player triggers one of them, all checkpoints in the group will trigger as well. This also sets a session flag, so you can trigger other entities when the player triggers the checkpoint using this flag.
 
 ### Reskinnable Floating Debris
 
