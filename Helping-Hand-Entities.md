@@ -114,7 +114,7 @@ Like multi-node moving platforms, except upside-down. The player can fall throug
 
 ### No Dash Refill Springs and Custom Dash Refill Springs
 
-No Dash Refill Springs are springs that don't give your dash back when you use them. Custom Dash Refill Springs are springs that give you (or take away!) a _custom amount_ of dashes when you use them. Both are reskinnable.
+No Dash Refill Springs are springs that don't give your dash back when you use them. Custom Dash Refill Springs are springs that give you (or take away!) a _custom amount_ of dashes when you use them. Both are reskinnable, and you can also toggle whether they refill stamina or not.
 
 ### Spinner Breaking Balls
 
