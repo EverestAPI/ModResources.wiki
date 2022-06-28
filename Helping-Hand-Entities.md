@@ -230,7 +230,7 @@ This controllers sets a flag when one of the button bindings is held (Jump, Grab
 
 ### Set Flag On Action Controller
 
-This controllers sets a flag when the player stands on the ground, is in mid-air, is climbing, is dashing or is swimming, and unsets it when they are done doing so. This allows you to make extra things happen when they do that. If you need more actions, send max480 a request!
+This controllers sets a flag when the player stands on the ground, is in mid-air, is climbing, is dashing or is swimming, and unsets it when they are done doing so. This allows you to make extra things happen when they do that. _If you need more actions, send max480 a request on Discord or in GameBanana comments!_
 
 ## NPCs
 
