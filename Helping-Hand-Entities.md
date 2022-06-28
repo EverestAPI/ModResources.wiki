@@ -45,6 +45,8 @@
 	 * [Styleground Fade Controller](#styleground-fade-controller)
 	 * [Flag Logic Gate](#flag-logic-gate)
 	 * [Set Flag On Spawn Controller](#set-flag-on-spawn-controller)
+	 * [Set Flag On Button Press Controller](#set-flag-on-button-press-controller)
+	 * [Set Flag On Action Controller](#set-flag-on-action-controller)
   * [NPCs](#npcs)
 	 * [More Custom NPC](#more-custom-npc)
 	 * [Custom NPC with XML](#custom-npc-with-xml)
@@ -221,6 +223,14 @@ This is a controller (invisible on the map) that allows you to calculate a flag 
 ### Set Flag On Spawn Controller
 
 This controller can set or unset a flag (or multiple of them) when the player enters the room it is in, or respawns in it. This is useful in (rare) cases where resetting a flag on respawn is necessary, and a flag trigger doesn't set the flag early enough after respawn.
+
+### Set Flag On Button Press Controller
+
+This controllers sets a flag when one of the button bindings is held (Jump, Grab, Dash etc) and unsets it when the button is released, allowing you to bind extra actions to those buttons.
+
+### Set Flag On Action Controller
+
+This controllers sets a flag when the player stands on the ground, is in mid-air, is climbing, is dashing or is swimming, and unsets it when they are done doing so. This allows you to make extra things happen when they do that. If you need more actions, send max480 a request!
 
 ## NPCs
 
