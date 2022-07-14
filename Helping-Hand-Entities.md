@@ -18,6 +18,7 @@
 	 * [Upside-Down Moving Platforms](#upside-down-moving-platforms)
 	 * [No Dash Refill Springs and Custom Dash Refill Springs](#no-dash-refill-springs-and-custom-dash-refill-springs)
 	 * [Spinner Breaking Balls](#spinner-breaking-balls)
+	 * [Flag Pickups](#flag-pickups)
   * [Solids](#solids)
 	 * [One-Way Invisible Barriers](#one-way-invisible-barriers)
 	 * [Upside-Down and Sideways Jumpthroughs](#upside-down-and-sideways-jumpthroughs)
@@ -124,6 +125,12 @@ Balls that explode when touching crystal spinners of the color you specify, brea
 
 _This entity was done as a request in June 2020, but was never put into use and had no sprite made for it. As such, the entity is provided with a placeholder sprite, and you should replace it with your own. If you are interested in making a proper default sprite, let max480 know!_
 
+### Flag Pickups
+
+An object you can pick up on the ground, that triggers a flag and starts following you like a strawberry when picked up. It is collected when another flag activates, or like a strawberry. It can also be made to appear only if a certain flag is set, and is reskinnable through Sprites.xml.
+
+This can be used to make the player carry an item from a point to another in a map, in combination with other flag-triggered objects (like temple gates or switch gates).
+
 ## Solids
 
 ### One-Way Invisible Barriers
@@ -146,7 +153,13 @@ Like the Custom Bird Tutorial from Everest... but without the bird, just with th
 
 ### Hint Decals
 
-Decals that only show up when a given button is held (by default H on keyboard, Right Shoulder on controller). Intended for optional hints for a puzzle. The helper also comes with a Custom Tutorial Bird preset to tell the player about the button.
+Decals that only show up when a given button is held (by default H on keyboard, Right Shoulder on controller). Intended for optional hints for a puzzle.
+
+The helper also comes with a Custom Tutorial Bird preset for Ahorn to tell the player about the button. If you use Lönn, you can place a Custom Tutorial Bird, and fill "Info" with `MAXHELPINGHAND_SHOWHINTS` and "Controls" with `ShowHints` for the same effect.
+
+### Flag Decals
+
+Decals that only show up when a flag is active or inactive. You can give it an "appear" and a "disappear" animation as well.
 
 ### Hints Flag Controller
 
@@ -236,7 +249,7 @@ This controllers sets a flag when the player stands on the ground, is in mid-air
 
 ### More Custom NPC
 
-Custom NPCs from Everest, but you can add 2 nodes to define the zone in which they can be interacted with. You can also pick to only play some frames of the chosen animation: this is mainly useful for vanilla NPCs. This also comes with presets for Granny, Oshiro and Theo, and the Badeline boss you can directly use in Ahorn!
+Custom NPCs from Everest, but you can add 2 nodes to define the zone in which they can be interacted with. You can also pick to only play some frames of the chosen animation: this is mainly useful for vanilla NPCs. This also comes with presets for Granny, Oshiro and Theo, and the Badeline boss you can directly use in Ahorn! _(the presets are not available in Lönn yet)_
 
 ### Custom NPC with XML
 
