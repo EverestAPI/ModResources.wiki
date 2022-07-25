@@ -149,7 +149,7 @@ Exit blocks that only appear when a flag is enabled. You can also make them appe
 
 ### Custom Tutorials with No Bird
 
-Like the Custom Bird Tutorial from Everest... but without the bird, just with the bubble. You can use it with a decal to make something else "talk" for example. You can also remove the pointer and turn the bubble into a rectangle! Can be used with Custom Tutorial Bird Triggers to show or hide the bubble.
+Like the Custom Bird Tutorial from Everest... but without the bird, just with the bubble. You can use it with a decal to make something else "talk" for example. You can also make the bubble point in any of the 4 directions, or remove the pointer entirely and turn the bubble into a rectangle! Can be used with Custom Tutorial Bird Triggers to show or hide the bubble.
 
 ### Hint Decals
 
