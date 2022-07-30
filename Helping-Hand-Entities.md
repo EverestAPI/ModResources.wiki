@@ -48,6 +48,7 @@
 	 * [Set Flag On Spawn Controller](#set-flag-on-spawn-controller)
 	 * [Set Flag On Button Press Controller](#set-flag-on-button-press-controller)
 	 * [Set Flag On Action Controller](#set-flag-on-action-controller)
+	 * [Expand Trigger Controller](#expand-trigger-controller)
   * [NPCs](#npcs)
 	 * [More Custom NPC](#more-custom-npc)
 	 * [Custom NPC with XML](#custom-npc-with-xml)
@@ -239,11 +240,17 @@ This controller can set or unset a flag (or multiple of them) when the player en
 
 ### Set Flag On Button Press Controller
 
-This controllers sets a flag when one of the button bindings is held (Jump, Grab, Dash etc) and unsets it when the button is released, allowing you to bind extra actions to those buttons.
+This controller sets a flag when one of the button bindings is held (Jump, Grab, Dash etc) and unsets it when the button is released, allowing you to bind extra actions to those buttons.
+
+Alternatively, it can also toggle the flag whenever the given button is pressed, by enabling the "Toggle Mode" option.
 
 ### Set Flag On Action Controller
 
-This controllers sets a flag when the player stands on the ground, is in mid-air, is climbing, is dashing or is swimming, and unsets it when they are done doing so. This allows you to make extra things happen when they do that. _If you need more actions, send max480 a request on Discord or in GameBanana comments!_
+This controller sets a flag when the player stands on the ground, is in mid-air, is climbing, is dashing or is swimming, and unsets it when they are done doing so. This allows you to make extra things happen when they do that. _If you need more actions, send max480 a request on Discord or in GameBanana comments!_
+
+### Expand Trigger Controller
+
+Drop this controller on a trigger, and it will be extended to cover the entire screen in-game. This can be useful to keep your map tidy in the editor, as triggers covering the entire screen can be annoying.
 
 ## NPCs
 
@@ -254,6 +261,12 @@ Custom NPCs from Everest, but you can add 2 nodes to define the zone in which th
 ### Custom NPC with XML
 
 This is useful if you want to make a custom NPC with more complex animations (varying frame rates or randomized animations). If you give it no dialogue, you can use it as an "XML decal", without a speech bubble.
+
+You can make it play an animation during a Lua cutscene with the following code:
+```lua
+celeste.Mod.MaxHelpingHand.Entities.MoreCustomNPC.GetNPC("bird"):PlayAnimation("jump")
+```
+`bird` being the name of the sprite of the NPC you want to change the animation of, and `jump` the name of the new animation.
 
 ### Badeline Sprite
 
