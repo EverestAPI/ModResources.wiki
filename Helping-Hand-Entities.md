@@ -268,6 +268,12 @@ celeste.Mod.MaxHelpingHand.Entities.MoreCustomNPC.GetNPC("bird"):PlayAnimation("
 ```
 `bird` being the name of the sprite of the NPC you want to change the animation of, and `jump` the name of the new animation.
 
+You can make the sprite turn around with the following code:
+```lua
+celeste.Mod.MaxHelpingHand.Entities.MoreCustomNPC.GetNPC("bird"):SetHorizontalScale(-1)
+```
+-1 flips the sprite, 1 returns it back to normal.
+
 ### Badeline Sprite
 
 A standing or floating Badeline NPC you can place in your map. Couple it with an invisible custom NPC and you'll get an interactable Badeline NPC with hair.
