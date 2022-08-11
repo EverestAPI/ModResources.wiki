@@ -113,9 +113,34 @@ When getting values or calling methods on C# objects, it's important to know abo
 A static method or field exists on the _class_, like `calc.Circle` or `csharpVector2.Lerp(start_pos, end_pos, amount)`, while an instance method or field exists on some _instance_ of that class, like `player.Position` or `level:GetSpawnPoint(pos)`.
 **In Lua, an instance method is called with `instance:methodname()` rather than `instance.methodname()`**.
 
+# Getting Entities
+
 # Coroutines: What does it mean to take time to do something?
 
+In Monocle (the engine Celeste is built with), there's a concept of _coroutines_, which are a way to have a function pause and then continue later.
+You can tell that a C# method is a coroutine because it will return an `IEnumerator`.
+If a function or method is set up as a coroutine, you can do things like waiting (with [`wait`](https://storage.googleapis.com/lua-cutscenes-documentation/modules/helper_functions.html#helpers.wait)), calling other coroutines, and switching to other coroutines entirely.
+
 ## `await`
+
+The `coroutine.await()` function allows you to call C# coroutines.
+For example:
+```lua
+-- worse version of CS02_Mirror
+function onBegin()
+  -- get a DreamBlock somehow
+  dream_block = ???
+  -- get a DreamMirror somehow
+  mirror = ???
+  break_direction = 0
+
+  -- break the mirror
+  coroutine.yield(mirror.BreakRoutine(break_direction))
+  -- this code only runs once it's finished breaking:
+  coroutine.yield(dream_block.Activate())
+  -- the cutscene only finishes once the dream block has activated
+end
+```
 
 ### Zooming the camera
 
