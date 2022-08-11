@@ -7,7 +7,7 @@ All code snippets here are free to use in your cutscenes and are released into t
 
 A cutscene is a `.lua` file placed within your packaged mod; its path should usually be `Assets/yournickname/yourmodname/cutscenename.lua`, for which you would enter `Assets/yournickname/yourmodname/cutscenename` into an entity's parameters.
 
-When something happens (like the player talking to a Lua Talker or entering a Lua Cutscene Trigger), one of the functions in that lua file with be run (provided it exists). All cutscenes can define the following functions:
+When something happens (like the player talking to a Lua Talker or entering a Lua Cutscene Trigger), one of the functions in that lua file will be run (provided it exists). All cutscenes can define the following functions:
 
 ```lua
 function onBegin()
