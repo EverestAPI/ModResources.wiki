@@ -105,7 +105,7 @@ function onBegin()
 end
 ```
 
-You can find a list of all the methods and fields of a class by [decompiling it](https://github.com/EverestAPI/Resources/wiki/FAQ#what-are-you-using-to-look-inside-celestes-code) or looking at its metadata in an IDE.
+You can find a list of all the methods and fields of a class by [decompiling it](https://github.com/EverestAPI/Resources/wiki/Making-Code-Mods#reading-the-games-code) or looking at its metadata in an IDE.
 
 ## Static vs. Instance methods / fields
 
