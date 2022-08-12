@@ -106,6 +106,7 @@ end
 ```
 
 You can find a list of all the methods and fields of a class by [decompiling it](https://github.com/EverestAPI/Resources/wiki/Making-Code-Mods#reading-the-games-code) or looking at its metadata in an IDE.
+Note that whether a method is marked as `public` or `private` is not relevant when using lua — you can call private methods and get private fields the same way as public ones.
 
 ## Static vs. Instance methods / fields
 
