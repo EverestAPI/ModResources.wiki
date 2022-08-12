@@ -127,7 +127,7 @@ If a function or method is set up as a coroutine, you can do things like waiting
 The `coroutine.await()` function allows you to call C# coroutines.
 For example:
 ```lua
--- worse version of CS02_Mirror
+-- minimal version of CS02_Mirror
 function onBegin()
   -- get a DreamBlock from the room
   dream_block = getEntity("DreamBlock")
@@ -136,9 +136,9 @@ function onBegin()
   break_direction = 0
 
   -- break the mirror
-  coroutine.yield(mirror.BreakRoutine(break_direction))
+  coroutine.yield(mirror:BreakRoutine(break_direction))
   -- this code only runs once it's finished breaking:
-  coroutine.yield(dream_block.Activate())
+  coroutine.yield(dream_block:Activate())
   -- the cutscene only finishes once the dream block has activated
 end
 ```
