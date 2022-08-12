@@ -69,6 +69,8 @@ end
 
 Note that in the documentation this function is written as `helpers.setCameraOffset(x[, y])`; the square brackets mean that that argument is optional.
 
+## Persistent data: Remembering things through room transitions
+
 # Accessing and using C# objects
 
 ## `require`
