@@ -129,10 +129,10 @@ For example:
 ```lua
 -- worse version of CS02_Mirror
 function onBegin()
-  -- get a DreamBlock somehow
-  dream_block = ???
-  -- get a DreamMirror somehow
-  mirror = ???
+  -- get a DreamBlock from the room
+  dream_block = getEntity("DreamBlock")
+  -- get a DreamMirror from the room
+  mirror = getEntity("DreamMirror")
   break_direction = 0
 
   -- break the mirror
