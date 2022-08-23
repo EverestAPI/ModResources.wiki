@@ -6,6 +6,7 @@ All code snippets here are free to use in your cutscenes and are released into t
 # Warm-up: Cutscene structure
 
 A cutscene is a `.lua` file placed within your packaged mod; its path should usually be `Assets/yournickname/yourmodname/cutscenename.lua`, for which you would enter `Assets/yournickname/yourmodname/cutscenename` into an entity's parameters.
+This path should use `/` characters rather than `\`, even on windows, due to the way Everest reads modded assets.
 
 When something happens (like the player talking to a Lua Talker or entering a Lua Cutscene Trigger), one of the functions in that lua file will be run (provided it exists), and can take arguments (though it doesn't have to). All cutscenes can define the following functions:
 
@@ -39,6 +40,8 @@ end
 ```
 
 You can define functions other than these, and call them whenever you want, in order to decrease repetition in your code.
+
+## Cutscene Arguments
 
 ## Helper functions
 
