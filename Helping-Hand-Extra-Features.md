@@ -44,4 +44,4 @@ If your map is in `Maps/yourmapfoldername/map.bin`, put the strawberry image to 
 
 The wipe is the animation that is played to fade the screen out, most frequently when Madeline dies.
 
-If you have a series of 1920x1080 PNG files in black and white (or black and transparent), you can turn it into a custom wipe. [Visit this website for instructions!](https://max480-random-stuff.herokuapp.com/celeste/wipe-converter)
+If you have a series of 1920x1080 PNG files in black and white (or black and transparent), you can turn it into a custom wipe. [Visit this website for instructions!](https://max480-random-stuff.appspot.com/celeste/wipe-converter)
