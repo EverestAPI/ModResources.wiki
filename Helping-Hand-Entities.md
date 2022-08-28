@@ -86,7 +86,7 @@ Touch switches that activate a flag, and switch gates that listen to a flag. Che
 
 #### Moving Flag Touch Switches (requires Outback Helper)
 
-A mix of the above with moving touch switches from Outback Helper!
+A mix of the above with moving touch switches from Outback Helper. You can also customize the time it takes to go from a position to another!
 
 #### Shatter Flag Switch Gates (requires Vortex Helper)
 
