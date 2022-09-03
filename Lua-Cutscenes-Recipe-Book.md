@@ -72,6 +72,26 @@ end
 
 Note that in the documentation this function is written as `helpers.setCameraOffset(x[, y])`; the square brackets mean that that argument is optional.
 
+### Saving things into variables
+
+```lua
+function onBegin()
+  ran_before = getFlag("example_cutscene_ran")
+
+  if ran_before then
+    endCutscene()
+  else
+    setFlag("test_cutscene_ran", true)
+    
+    if getFlag("some_other_flag") then
+      say("EXAMPLE_CUTSCENE_DIALOG_1")
+    else
+      say("EXAMPLE_CUTSCENE_DIALOG_2")
+    end
+  end
+end
+```
+
 ## Persistent data: Remembering things through room transitions
 
 # Accessing and using C# objects
