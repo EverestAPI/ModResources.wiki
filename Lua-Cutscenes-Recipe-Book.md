@@ -48,6 +48,7 @@ You can define functions other than these, and call them whenever you want, in o
 Lua Cutscenes provides many helper functions that let you do things in your cutscenes; a full list is available [here](https://storage.googleapis.com/lua-cutscenes-documentation/modules/helper_functions.html), and the lua code those functions are written in is [here](https://github.com/Cruor/LuaCutscenes/blob/master/LuaCutscenes/Assets/LuaCutscenes/helper_functions.lua).
 
 To call a function, for example [`setCameraOffset`](https://storage.googleapis.com/lua-cutscenes-documentation/modules/helper_functions.html#helpers.setCameraOffset), you write the name of the function (you don't need to put `helpers`), followed by the list of arguments you want to give it, like this:
+
 ```lua
 function onBegin()
   -- set the camera offset to 0.5 in the x direction
@@ -72,17 +73,23 @@ end
 
 Note that in the documentation this function is written as `helpers.setCameraOffset(x[, y])`; the square brackets mean that that argument is optional.
 
-### Saving things into variables
+## Persistent data: Remembering things through room transitions
+
+### Flags
+
+You can get and set flags to store data, and this is typically used to
 
 ```lua
 function onBegin()
+  -- find out if the cutscene has run before
   ran_before = getFlag("example_cutscene_ran")
 
-  if ran_before then
-    endCutscene()
-  else
+  -- if this is the first time:
+  if not ran_before then
+    -- set this for the next time round
     setFlag("test_cutscene_ran", true)
-    
+
+    -- do some cutscene stuff; in this case, trigger one of two dialog paths based on a different flag
     if getFlag("some_other_flag") then
       say("EXAMPLE_CUTSCENE_DIALOG_1")
     else
@@ -92,20 +99,21 @@ function onBegin()
 end
 ```
 
-## Persistent data: Remembering things through room transitions
-
 # Accessing and using C# objects
 
 ## `require`
 
 You can get a C# class like this:
+
 ```lua
 local calc = require("#monocle.calc")
 ```
+
 It's good practice to have all your `require` statements at the top of your cutscene file, outside of any functions.
 Some of these classes are already imported by the helper functions (see [here](https://github.com/Cruor/LuaCutscenes/blob/master/LuaCutscenes/Assets/LuaCutscenes/helper_functions.lua#L11))
 
 Once you've done that, you can then call methods on the class:
+
 ```lua
 local calc = require("#monocle.calc")
 
@@ -114,13 +122,14 @@ function onBegin()
   --            . (1, 1)
   --           /
   --          /
-  --         /      <-- here
+  --         /)     <-- here
   -- (0, 0) .----
-  log(calc.Angle(vector2(1, 1))
+  log(calc.Angle(vector2(1, 1)))
 end
 ```
 
 You can also get static fields on classes:
+
 ```lua
 local calc = require("#monocle.calc")
 
@@ -137,9 +146,61 @@ Note that whether a method is marked as `public` or `private` is not relevant wh
 
 When getting values or calling methods on C# objects, it's important to know about the differences between static and instance methods.
 A static method or field exists on the _class_, like `calc.Circle` or `csharpVector2.Lerp(start_pos, end_pos, amount)`, while an instance method or field exists on some _instance_ of that class, like `player.Position` or `level:GetSpawnPoint(pos)`.
-**In Lua, an instance method is called with `instance:methodname()` rather than `instance.methodname()`**.
+**In Lua, an instance method is called with `instance:methodname()` rather than `instance.methodname()`.**
+
+## Enums
+
+[Enum members](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/enum), for technical reasons, cannot be retrieved like normal static fields.
+Instead, you can use the `getEnum(enum, value)` helper function, called with the **full name** of the enum type and the name of the member you want.
+For example, to get `MoveBlock.Directions.Right`, you can use `getEnum("Celeste.MoveBlock.Directions", "Right")`.
+
+## Example: Talking to Badeline
+
+The following functions (adapted from the vanilla cutscene in the last checkpoint of Farewell) allow you to create and remove a Badeline entity that doesn't do anything by itself, which is good for dialog:
+
+```lua
+-- store the badeline entity outside the functions, so it can be accessed whenever necessary
+badeline = nil
+
+function badeline_appears(left_side)
+  -- determine the position and flipping properties
+  if left_side then
+    pos_x = player.Position.X - 18
+    scale = 1
+  else
+    pos_x = player.Position.X + 18
+    scale = -1
+  end
+  pos_y = player.Position.Y - 8
+
+  -- create and add a new badeline dummy entity
+  badeline = celeste.BadelineDummy(vector2(pos_x, pos_y))
+  badeline.Sprite.Scale.X = scale;
+  getLevel():Add(badeline)
+
+  -- play sound + effect
+  getLevel().Displacement:AddBurst(badeline.Center, 0.5, 8, 32, 0.5);
+  Audio.Play("event:/char/badeline/maddy_split", badeline.Position);
+
+  -- wait until the next frame so all that can take effect properly
+  wait()
+end
+
+function badeline_vanishes()
+  -- tell the badeline entity to disappear
+  badeline:Vanish()
+  Input.Rumble(getEnum("Celeste.RumbleStrength", "Medium"), getEnum("Celeste.RumbleLength", "Medium"))
+  -- clear the stored variable so the memory can be used for something else
+  badeline = nil
+
+  -- wait until the next frame
+  wait()
+end
+```
 
 # Getting Entities
+
+<!-- TODO -->
 
 # Coroutines: What does it mean to take time to do something?
 
@@ -151,6 +212,7 @@ If a function or method is set up as a coroutine, you can do things like waiting
 
 The `coroutine.await()` function allows you to call C# coroutines.
 For example:
+
 ```lua
 -- minimal version of CS02_Mirror
 function onBegin()
@@ -170,8 +232,16 @@ end
 
 ### Zooming the camera
 
+<!-- TODO -->
+
 ## Delegates
+
+<!-- TODO -->
 
 ## Doing multiple things at once
 
+<!-- TODO -->
+
 # Adding entities to the level
+
+<!-- TODO -->
