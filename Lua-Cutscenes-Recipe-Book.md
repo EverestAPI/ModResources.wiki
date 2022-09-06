@@ -64,8 +64,8 @@ function onBegin()
   wait(1.5)
 
   -- make some variables to use (generally, pick an alphanumeric name without spaces, and starting with a letter):
-  offset_x = -1
-  offset_y = 0.1
+  local offset_x = -1
+  local offset_y = 0.1
   -- then use them:
   setCameraOffset(offset_x, offset_y)
 end
@@ -82,7 +82,7 @@ You can get and set flags to store data, and this is typically used to
 ```lua
 function onBegin()
   -- find out if the cutscene has run before
-  ran_before = getFlag("example_cutscene_ran")
+  local ran_before = getFlag("example_cutscene_ran")
 
   -- if this is the first time:
   if not ran_before then
@@ -160,18 +160,18 @@ The following functions (adapted from the vanilla cutscene in the last checkpoin
 
 ```lua
 -- store the badeline entity outside the functions, so it can be accessed whenever necessary
-badeline = nil
+local badeline = nil
 
 function badeline_appears(left_side)
   -- determine the position and flipping properties
   if left_side then
-    pos_x = player.Position.X - 18
-    scale = 1
+    local pos_x = player.Position.X - 18
+    local scale = 1
   else
-    pos_x = player.Position.X + 18
-    scale = -1
+    local pos_x = player.Position.X + 18
+    local scale = -1
   end
-  pos_y = player.Position.Y - 8
+  local pos_y = player.Position.Y - 8
 
   -- create and add a new badeline dummy entity
   badeline = celeste.BadelineDummy(vector2(pos_x, pos_y))
@@ -217,10 +217,10 @@ For example:
 -- minimal version of CS02_Mirror
 function onBegin()
   -- get a DreamBlock from the room
-  dream_block = getEntity("DreamBlock")
+  local dream_block = getEntity("DreamBlock")
   -- get a DreamMirror from the room
-  mirror = getEntity("DreamMirror")
-  break_direction = 0
+  local mirror = getEntity("DreamMirror")
+  local break_direction = 0
 
   -- break the mirror
   coroutine.yield(mirror:BreakRoutine(break_direction))
@@ -230,9 +230,36 @@ function onBegin()
 end
 ```
 
-### Zooming the camera
+### Controlling the camera
 
-<!-- TODO -->
+<!-- TODO: focus on point; offset etc -->
+
+Zooming the camera is done like this:
+
+```lua
+-- zoom to a point
+-- * position is a vector2 for where to zoom to
+-- * zoom_amount is a number (how much to zoom)
+-- * duration is a number (how many seconds the zoom should take)
+-- because this uses coroutine.yield, your cutscene will only resume after the zoom is finished
+coroutine.yield(engine.Scene:ZoomTo(position, zoom_amount, duration))
+
+-- zoom out again
+-- again, your cutscene will only resume after the zoom is finished
+coroutine.yield(engine.Scene:ZoomBack(duration))
+
+-- zoom instantly
+engine.Scene:ZoomSnap(vector2(x_position, y_position), zoom_amount)
+-- or
+engine.Scene:ResetZoom()
+
+-- zoom to a point, but from an already-zoomed-in state
+-- works like ZoomTo, but cleanly transitions
+coroutine.yield(engine.Scene:ZoomAcross(new_position, new_zoom_amount, duration))
+```
+
+Note that the positions here are screen-space positions.
+<!-- TODO: how to convert -->
 
 ## Delegates
 
@@ -240,7 +267,36 @@ end
 
 ## Doing multiple things at once
 
-<!-- TODO -->
+A `Coroutine` is a type of `Component` (a thing that can be put onto an entity, and which does extra stuff of some kind) that can be used as a sort of "glue" between an entity and a function that takes time.
+You use them like this:
+
+```lua
+local monocle = require("#monocle")
+
+-- store the coroutine out here so we can cancel it
+local coroutine = nil
+
+function onBegin()
+  -- create a Coroutine to zoom the camera
+  coroutine = monocle.Coroutine(engine.Scene:ZoomTo(position, zoom_amount, duration))
+  -- attach the Coroutine to the cutscene entity (either trigger or talker)
+  cutsceneEntity:Add(coroutine)
+  -- the camera zoom is now taking effect
+
+  -- this will pause the cutscene code until it's finished, but the camera zoom will continue in the background
+  say("EXAMPLE_CUTSCENE_DIALOG_1")
+end
+
+function onEnd(room, wasSkipped)
+  -- now, what if the player was really quick mashing buttons? let's make sure the zoom is cancelled
+  -- the if statement is to make sure we don't try to cancel nil
+  if coroutine then
+    coroutine:Cancel()
+  end
+
+  engine.Scene:ResetZoom()
+end
+```
 
 # Adding entities to the level
 
