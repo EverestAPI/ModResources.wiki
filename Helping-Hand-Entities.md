@@ -244,6 +244,8 @@ This controller sets a flag when one of the button bindings is held (Jump, Grab,
 
 Alternatively, it can also toggle the flag whenever the given button is pressed, by enabling the "Toggle Mode" option.
 
+This controller can also be made to toggle / activate the flag after the button was held for a certain amount of time, rather than instantly.
+
 ### Set Flag On Action Controller
 
 This controller sets a flag when the player stands on the ground, is in mid-air, is climbing, is dashing or is swimming, and unsets it when they are done doing so. This allows you to make extra things happen when they do that. _If you need more actions, send max480 a request on Discord or in GameBanana comments!_
