@@ -226,9 +226,9 @@ If this controller is present in a room, it will change the speed at which the p
 
 ### Styleground Fade Controller
 
-If this controller is present in a room, it will take control of all of the stylegrounds that have a given flag, and will make them fade in or out when the flag is toggled. This differs from the previous two ones, since it is not limited to parallax stylegrounds, and can also be used for effects.
+If this controller is present in a room, it will take control of all of the stylegrounds that have a given flag in their "Flag" or "Not Flag" field (depending on whether "Not Flag" is checked or not), and will make them fade in or out when the flag is toggled. This differs from the previous two ones, since it is not limited to parallax stylegrounds, and can also be used for effects.
 
-In the rooms where the controller is, the stylegrounds should **only be hidden by the flag and not by something else** (such as room names or "Not Flag"). This is because the controller takes control of the stylegrounds' visibility and checks for the flag directly to make them fade. Those stylegrounds will behave as normal in other rooms of your map, so you're free to hide them using room names there!
+In the rooms where the controller is, the stylegrounds should **only be hidden by the flag and not by something else** (such as room names). This is because the controller takes control of the stylegrounds' visibility and checks for the flag directly to make them fade. Those stylegrounds will behave as normal in other rooms of your map, so you're free to hide them using room names there!
 
 ### Flag Logic Gate
 
