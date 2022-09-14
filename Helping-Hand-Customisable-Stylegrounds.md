@@ -36,7 +36,7 @@ Just like the vanilla blackhole effect, except you can change all the colors, an
 
 ## Northern Lights with Custom Colors
 
-Northern lights, but with customizable colors for the lights and background. You can also remove the gradient background and only keep the lights, or change the amount of particles and strands (horizontal lines).
+Northern lights, but with customizable colors for the lights and background. You can also remove the gradient background and only keep the lights, or change the amount of strands (moving lines) and of falling particles.
 
 ## Heat Wave not affecting color grade
 
