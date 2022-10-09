@@ -99,6 +99,9 @@ function onBegin()
 end
 ```
 
+### Counters
+// TODO
+
 # Accessing and using C# objects
 
 ## `require`
