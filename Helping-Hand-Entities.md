@@ -28,6 +28,7 @@
 	 * [Hint Decals](#hint-decals)
 	 * [Hints Flag Controller](#hints-flag-controller)
 	 * [Glass Exit Blocks](#glass-exit-blocks)
+	 * [Glass Falling Blocks](#glass-falling-blocks)
 	 * [Temple Eye tracking Madeline](#temple-eye-tracking-madeline)
 	 * [Lit Blue Torch](#lit-blue-torch)
   * [Collectables](#collectables)
@@ -169,6 +170,10 @@ Sets a flag when the Hint button is held (by default H on keyboard, Right Should
 ### Glass Exit Blocks
 
 A glass block that fades in when you get out of its hitbox, like vanilla exit blocks. Only works in combination with customizable glass blocks from this helper.
+
+### Glass Falling Blocks
+
+A glass block that falls when Madeline grabs on it or stands on it, like vanilla falling blocks. Use a Customizable Glass Block Controller in order to fill the block with the colors you want.
 
 ### Temple Eye tracking Madeline
 
