@@ -17,9 +17,21 @@ This allows you to have an animation you can use as any other parallax stylegrou
 
 In order to make an animated parallax:  
 
-*   add all your frames in `Graphics/Atlases/Gameplay/bgs/MaxHelpingHand/animatedParallax/YourModName/bgName00.png`, `bgName01.png`, etc...
-*   if you want a specific frame rate, specify it in the animation name by adding `XXfps` at the end of it: `mySlowBackground3fps00.png`, `mySlowBackground3fps01.png`... If you don't, the default frame rate will be 12fps (same as for decals). The frame rate does not have to be an integer: `myVerySlowBackground0.5fps00.png` will display at 0.5 frames per second (1 frame every 2 seconds).
-*   then, set up one of the frames as a parallax styleground in Ahorn as you would for a regular parallax.
+*   add all your frames in `Graphics/Atlases/Gameplay/bgs/MaxHelpingHand/animatedParallax/YourModName/bgName00.png`, `bgName01.png`, etc... 
+*   then, set up one of the frames as a parallax styleground in Ahorn / Lönn as you would for a regular parallax.
+
+By default, the animation speed will be 12 frames per second (FPS), same as for decals, and the frames will play in order. If you want to customize either of those (including having frames that last longer than others), you can create a `bgName.meta.yaml` file next to `bgName00.png`, `bgName01.png`, etc:
+```yaml
+FPS: 2
+Frames: 0-5,6*4,9,8,7
+```
+- `FPS` is the animation speed in frames per second
+- `Frames` is the frame order, you can remove that line if you just want to set the animation speed. It follows the same format as the `frames` attribute in `Sprites.xml`:
+  - put the frame numbers separated by commas, like `4,2,8`
+  - instead of writing `3,3,3,3,3`, you can write `3*5`
+  - instead of writing `4,5,6,7,8`, you can write `4-8`
+
+This means the example file plays frames in this order, at 2 frames per second: 0, 1, 2, 3, 4, 5, 6, 6, 6, 6, 9, 8, 7.
 
 Those steps also work with **Sine Parallax Stylegrounds** from [Flaglines And Such](https://gamebanana.com/mods/53762), if you want your animated stylegrounds to oscillate as well.
 
