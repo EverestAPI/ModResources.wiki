@@ -43,6 +43,8 @@ You can define functions other than these, and call them whenever you want, in o
 
 ## Cutscene Arguments
 
+<!-- TODO -->
+
 ## Helper functions
 
 Lua Cutscenes provides many helper functions that let you do things in your cutscenes; a full list is available [here](https://storage.googleapis.com/lua-cutscenes-documentation/modules/helper_functions.html), and the lua code those functions are written in is [here](https://github.com/Cruor/LuaCutscenes/blob/master/LuaCutscenes/Assets/LuaCutscenes/helper_functions.lua).
@@ -77,32 +79,53 @@ Note that in the documentation this function is written as `helpers.setCameraOff
 
 ### Flags
 
-You can get and set flags to store data, and this is typically used to
+You can get and set flags to store data, and this is typically used to change a cutscene's behaviour depending on choices the player has made.
+For example, here is the code for a talker that has one dialog path when first talked to, and another if it's been talked to before:
 
 ```lua
-function onBegin()
+function onTalk()
   -- find out if the cutscene has run before
   local ran_before = getFlag("example_cutscene_ran")
 
   -- if this is the first time:
   if not ran_before then
     -- set this for the next time round
-    setFlag("test_cutscene_ran", true)
+    setFlag("example_cutscene_ran", true)
 
-    -- do some cutscene stuff; in this case, trigger one of two dialog paths based on a different flag
-    if getFlag("some_other_flag") then
-      say("EXAMPLE_CUTSCENE_DIALOG_1")
-    else
-      say("EXAMPLE_CUTSCENE_DIALOG_2")
-    end
+    -- display the first-time dialog
+    say("EXAMPLE_CUTSCENE_DIALOG_1")
+  else
+    -- display the talked-to dialog
+    say("EXAMPLE_CUTSCENE_DIALOG_2")
   end
 end
 ```
 
+By putting the `if` statement the other way around, you can make a cutscene that runs only once:
+
+```lua
+function onBegin()
+  if getFlag("example_cutscene_ran") then
+    -- the cutscene has already run, so don't run it again
+    return
+  end
+  setFlag("example_cutscene_ran", true)
+
+  -- handle the cutscene proper
+  say("EXAMPLE_CUTSCENE_DIALOG_1")
+end
+```
+
+Note that this technique doesn't prevent lua talkers from displaying their interact prompt, it just makes interacting with them do nothing.
+
 ### Counters
-// TODO
+
+<!-- TODO -->
 
 # Accessing and using C# objects
+
+The Lua Cutscenes helper functions are useful, but can't do everything.
+Fortunately, it is possible to interact with C# objects as well, which allows you to do almost anything — you can read and modify almost any data from anywhere in the game code, and call any C# method you like.
 
 ## `require`
 
@@ -201,19 +224,26 @@ function badeline_vanishes()
 end
 ```
 
-# Getting Entities
+## Generic Methods
+
+<!-- TODO -->
+
+### Example: Getting Entities
 
 <!-- TODO -->
 
 # Coroutines: What does it mean to take time to do something?
 
-In Monocle (the engine Celeste is built with), there's a concept of _coroutines_, which are a way to have a function pause and then continue later.
-You can tell that a C# method is a coroutine because it will return an `IEnumerator`.
-If a function or method is set up as a coroutine, you can do things like waiting (with [`wait`](https://storage.googleapis.com/lua-cutscenes-documentation/modules/helper_functions.html#helpers.wait)), calling other coroutines, and switching to other coroutines entirely.
+In Monocle (the engine Celeste is built with), there's a concept of _coroutines_, which are a way to have a function pause and then resume later.
+You can tell that a C# method can be made into a coroutine because it will return an `IEnumerator`.
 
-## `await`
+Additionally, the `onBegin` and `onTalk` functions are set up as coroutines, which means that they can be paused and resumed later.
+This is why only they can call functions like [`wait`](https://storage.googleapis.com/lua-cutscenes-documentation/modules/helper_functions.html#helpers.wait) and [`say`](https://storage.googleapis.com/lua-cutscenes-documentation/modules/helper_functions.html#helpers.say) ­— these functions need some way to pause the function and then resume it after the waiting or dialog is finished.
+In addition to calling those helper functions, you can do things like calling other coroutines with `coroutine.yield`.
 
-The `coroutine.await()` function allows you to call C# coroutines.
+## `yield`
+
+The `coroutine.yield` function allows you to call C# coroutines.
 For example:
 
 ```lua
@@ -225,7 +255,7 @@ function onBegin()
   local mirror = getEntity("DreamMirror")
   local break_direction = 0
 
-  -- break the mirror
+  -- break the mirror by running one of the mirror's coroutines
   coroutine.yield(mirror:BreakRoutine(break_direction))
   -- this code only runs once it's finished breaking:
   coroutine.yield(dream_block:Activate())
@@ -233,9 +263,12 @@ function onBegin()
 end
 ```
 
-### Controlling the camera
+<!-- TODO: switching to other coroutines? swapping immediately? -->
+
+### Example: Controlling the camera
 
 <!-- TODO: focus on point; offset etc -->
+<!-- TODO: reformat into more of a cutscene rather than collection of function calls -->
 
 Zooming the camera is done like this:
 
@@ -262,16 +295,23 @@ coroutine.yield(engine.Scene:ZoomAcross(new_position, new_zoom_amount, duration)
 ```
 
 Note that the positions here are screen-space positions.
+
 <!-- TODO: how to convert -->
 
 ## Delegates
 
 <!-- TODO -->
 
-## Doing multiple things at once
+## Making your own Coroutines
 
-A `Coroutine` is a type of `Component` (a thing that can be put onto an entity, and which does extra stuff of some kind) that can be used as a sort of "glue" between an entity and a function that takes time.
-You use them like this:
+Sometimes it is necessary to have two functions running in paralell, which `coroutine.yield` can't do.
+To do this, you can create a Monocle Coroutine, which is a sort of "glue" that attaches a compatible function to an entity, so that it acts like a cutscene for the lifetime of that entity.
+Choosing an appropriate entity to attach them to is important; usually the cutscene entity is the best choice.
+
+### From a C# Method
+
+Any C# method that returns an `IEnumerator` can be made into a `Coroutine`.
+Here is an example that displays some dialog while zooming in at the same time:
 
 ```lua
 local monocle = require("#monocle")
@@ -288,16 +328,86 @@ function onBegin()
 
   -- this will pause the cutscene code until it's finished, but the camera zoom will continue in the background
   say("EXAMPLE_CUTSCENE_DIALOG_1")
+
+  -- cancel the coroutine and detach it from the cutscene entity
+  coroutine:Cancel()
+  cutsceneEntity:Remove(coroutine)
+
+  -- zoom back out
+  coroutine.yield(engine.Scene:ZoomBack(duration))
 end
 
 function onEnd(room, wasSkipped)
-  -- now, what if the player was really quick mashing buttons? let's make sure the zoom is cancelled
-  -- the if statement is to make sure we don't try to cancel nil
+  -- now, what if the player skipped the cutscene? let's make sure the zoom is cancelled
+  -- the if statement is to make sure we don't try to cancel a nil value
   if coroutine then
     coroutine:Cancel()
+    cutsceneEntity:Remove(coroutine)
   end
 
+  -- make sure no zoom effects leak past the end of the cutscene
   engine.Scene:ResetZoom()
+end
+```
+
+### From a Lua Function
+
+It is also possible to convert Lua functions into Coroutine instances, which effectively allows you to run several cutscenes at once.
+This is more fragile, especially if those functions outlive your main cutscene function.
+
+Here is a helper function to convert a Lua function into a Monocle Coroutine:
+
+```lua
+local lua_helper = celesteMod.LuaCutscenes.LuaHelper
+local monocle = require("#monocle")
+
+local function makeCoroutine(func)
+  return monocle.Coroutine(lua_helper.LuaCoroutineToIEnumerator(coroutine.create(func)))
+end
+```
+
+This can be used like this:
+
+```lua
+local lua_helper = celesteMod.LuaCutscenes.LuaHelper
+local monocle = require("#monocle")
+
+local function makeCoroutine(func)
+  return monocle.Coroutine(lua_helper.LuaCoroutineToIEnumerator(coroutine.create(func)))
+end
+
+---
+
+local function walkBackAndForth()
+  -- this 'mini cutscene' runs forever, and causes the player to walk back and forth
+  -- it will be cancelled by calling Cancel on its Coroutine instance; it's OK that the function never actually ends
+  while true do
+    walk(16)
+    wait(0.5)
+    walk(-16)
+    wait(0.5)
+  end
+end
+
+-- variable to store the coroutine instance between onBegin and onEnd
+local walkBackAndForthCoroutine
+
+function onBegin()
+  -- begin walking back and forth
+  -- note that the function is passed to makeCoroutine without calling it, unlike how C# methods are done.
+  walkBackAndForthCoroutine = makeCoroutine(walkBackAndForth)
+  cutsceneEntity:Add(walkBackAndForthCoroutine)
+
+  -- at the same time, start the dialog
+  say("EXAMPLE_CUTSCENE_DIALOG_1")
+end
+
+function onEnd(room, wasSkipped)
+  -- either the dialog finished or the cutscene was skipped, so stop walking
+  if walkBackAndForthCoroutine then
+    walkBackAndForthCoroutine:Cancel()
+    cutsceneEntity:Remove(walkBackAndForthCoroutine)
+  end
 end
 ```
 
