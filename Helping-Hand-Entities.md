@@ -23,6 +23,7 @@
 	 * [One-Way Invisible Barriers](#one-way-invisible-barriers)
 	 * [Upside-Down and Sideways Jumpthroughs](#upside-down-and-sideways-jumpthroughs)
 	 * [Flag Exit Blocks](#flag-exit-blocks)
+	 * [Save File Strawberry Gates (requires Lunatic Helper)](#save-file-strawberry-gates-requires-lunatic-helper)
   * [Decorative and Tutorial](#decorative-and-tutorial)
 	 * [Custom Tutorials with No Bird](#custom-tutorials-with-no-bird)
 	 * [Hint Decals](#hint-decals)
@@ -146,6 +147,12 @@ Platforms you can only cross in one direction (left to right, right to left, or 
 ### Flag Exit Blocks
 
 Exit blocks that only appear when a flag is enabled. You can also make them appear or disappear while Madeline is in the room.
+
+### Save File Strawberry Gates (requires Lunatic Helper)
+
+These gates can be used to block the player unless they collected a certain amount of strawberries in the chapter, campaign or save file.
+
+They look and behave just like the Strawberry Gates from [Lunatic Helper](https://gamebanana.com/mods/53692)... and in fact they _are_ Strawberry Gates from Lunatic Helper, which is why you need to have this helper as well to use them. The only difference is that Strawberry Gates only count berries collected **during the current session**, while Save File Strawberry Gates read those **from the save** (for the current chapter, campaign, or entire save).
 
 ## Decorative and Tutorial
 
