@@ -150,7 +150,7 @@ Exit blocks that only appear when a flag is enabled. You can also make them appe
 
 ### Save File Strawberry Gates (requires Lunatic Helper)
 
-These gates can be used to block the player unless they collected a certain amount of strawberries in the chapter, campaign or save file.
+These gates can be used to block the player unless they collected a certain amount of strawberries in the chapter, campaign or save file. You can also choose if they should open once per save file, or once per session (like vanilla heart gates).
 
 They look and behave just like the Strawberry Gates from [Lunatic Helper](https://gamebanana.com/mods/53692)... and in fact they _are_ Strawberry Gates from Lunatic Helper, which is why you need to have this helper as well to use them. The only difference is that Strawberry Gates only count berries collected **during the current session**, while Save File Strawberry Gates read those **from the save** (for the current chapter, campaign, or entire save).
 
