@@ -6,6 +6,7 @@
   * [HD Parallax Stylegrounds](#hd-parallax-stylegrounds)
   * [Reskinning Strawberries in Menus](#reskinning-strawberries-in-menus)
   * [Custom Wipes](#custom-wipes)
+  * [Map Comments](#map-comments)
 
 </details>
 
@@ -57,3 +58,7 @@ If your map is in `Maps/yourmapfoldername/map.bin`, put the strawberry image to 
 The wipe is the animation that is played to fade the screen out, most frequently when Madeline dies.
 
 If you have a series of 1920x1080 PNG files in black and white (or black and transparent), you can turn it into a custom wipe. [Visit this website for instructions!](https://max480-random-stuff.appspot.com/celeste/wipe-converter)
+
+## Map Comments
+
+You can place an entity called "Comment" on your map in order to take notes. You can either see the comment you made by right-clicking it, or have it directly displayed on the map. This entity will have no effect in-game, and when distributing your map, you don't need to list max480's Helping Hand as a dependency, unless you use other things from the helper as well: if the player does not have it, they will only get warnings in their logs.
