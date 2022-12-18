@@ -61,4 +61,6 @@ If you have a series of 1920x1080 PNG files in black and white (or black and tra
 
 ## Map Comments
 
-You can place an entity called "Comment" on your map in order to take notes. You can either see the comment you made by right-clicking it, or have it directly displayed on the map. This entity will have no effect in-game, and when distributing your map, you don't need to list max480's Helping Hand as a dependency, unless you use other things from the helper as well: if the player does not have it, they will only get warnings in their logs.
+You can place an entity called "Comment" on your map in order to take notes. You can either see the comment you made by right-clicking it, or have it directly displayed on the map.
+
+This entity will have no effect in-game, and when distributing your map, you don't need to list max480's Helping Hand as a dependency, unless you use other things from the helper as well: if the player does not have it, they will only get warnings in their logs.
