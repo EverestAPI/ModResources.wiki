@@ -108,7 +108,7 @@ Works like a Dialog Cutscene from Everest, except you can make some dialog cutsc
 - use `{trigger 0}` to enable auto-skipping
 - use `{trigger 1}` to disable it
 
-This can be useful for a "one character interrupts another" effect.
+This can be used to give a "one character interrupts another" effect.
 
 Example English.txt:
 ```
