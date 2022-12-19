@@ -13,7 +13,7 @@
   * [Camera Catchup Speed](#camera-catchup-speed)
   * [Flag-Toggled Camera](#flag-toggled-camera)
   * [Camera Offset Border](#camera-offset-border)
-  * [One-Way- Camera](#one-way-camera)
+  * [One-Way Camera](#one-way-camera)
 * [Gameplay](#gameplay)
   * [Strawberry Collection Field](#strawberry-collection-field)
   * [Pop Strawberry Seeds](#pop-strawberry-seeds)
@@ -21,6 +21,7 @@
   * [Disable Ice Physics](#disable-ice-physice)
   * [Activate Timed Touch Switches Timer](#activate-timed-touch-switches-timer)
   * [Instant Lava Blocker](#instant-lava-blocker)
+  * [Auto-Skip Dialog Cutscene](#auto-skip-dialog-cutscene)
 * [Audio](#audio)
   * [Persistent Music Fade](#persistent-music-fade)
   * [Flag-Toggled Music Fade](#flag-toggled-music-fade)
@@ -100,6 +101,35 @@ This will freeze the timer of timed touch switches (from Outback Helper) until y
 This trigger works similarly to Everest's Lava Blocker Trigger. The difference is that it blocks rising lava immediately if you spawn inside the trigger. Regular Lava Blocker Triggers wait for you to move before blocking the lava. In either case, lava does not kill you before you move since it stops slightly before hitting you, so you should pick one of the two triggers depending on the behavior you want in that specific case.
 
 This trigger also works with Custom Rising Lava from Frost Helper, and with Sideways Lava.
+
+### Auto-Skip Dialog Cutscene
+
+Works like a Dialog Cutscene from Everest, except you can make some dialog cutscenes skip themselves without the player pressing Confirm:
+- use `{trigger 0}` to enable auto-skipping
+- use `{trigger 1}` to disable it
+
+This can be useful for a "one character interrupts another" effect.
+
+Example English.txt:
+```
+skippy_dialog_cutscene=
+    [MADELINE left normal]
+    This is a skippy dialog cutscene.
+
+    {trigger 0 skip}
+
+    [MADELINE left normal]
+    Time to skip
+
+    {trigger 1 stop skipping}
+
+    [BADELINE left scoff]
+    This is looking pretty weird, isn't it?
+```
+
+[Resulting cutscene](https://user-images.githubusercontent.com/52103563/208523381-7ebcdfaf-f8ee-4e7c-9962-68689bb7d84c.webm)
+
+For accessibility reasons, auto-skipping can be disabled in Mod Options, by turning on **Disable Dialogue Auto Skip**.
 
 ## Audio
 
