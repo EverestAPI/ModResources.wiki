@@ -164,7 +164,7 @@ Like the Custom Bird Tutorial from Everest... but without the bird, just with th
 
 Decals that only show up when a given button is held (by default H on keyboard, Right Shoulder on controller). Intended for optional hints for a puzzle.
 
-The helper also comes with a Custom Tutorial Bird preset for Ahorn to tell the player about the button. If you use Lönn, you can place a Custom Tutorial Bird, and fill "Info" with `MAXHELPINGHAND_SHOWHINTS` and "Controls" with `ShowHints` for the same effect.
+The helper also comes with a Custom Tutorial Bird preset to tell the player about the button.
 
 ### Flag Decals
 
@@ -270,7 +270,9 @@ Drop this controller on a trigger, and it will be extended to cover the entire s
 
 ### More Custom NPC
 
-Custom NPCs from Everest, but you can add 2 nodes to define the zone in which they can be interacted with. You can also pick to only play some frames of the chosen animation: this is mainly useful for vanilla NPCs. This also comes with presets for Granny, Oshiro and Theo, and the Badeline boss you can directly use in Ahorn! _(the presets are not available in Lönn yet)_
+Custom NPCs from Everest, but you can add 2 nodes to define the zone in which they can be interacted with. You can also pick to only play some frames of the chosen animation: this is mainly useful for vanilla NPCs. This also comes with presets for Granny, Oshiro and Theo, and the Badeline boss you can directly use!
+
+The "Auto Skip Enabled" option adds the possibility to auto-skip some dialogue boxes, in the same way as with the Auto-Skip Dialog Cutscene Trigger. [Check its documentation for more details.](https://github.com/EverestAPI/ModResources/wiki/Helping-Hand-Triggers#auto-skip-dialog-cutscene)
 
 ### Custom NPC with XML
 
