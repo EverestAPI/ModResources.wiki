@@ -190,23 +190,24 @@ local badeline = nil
 
 function badeline_appears(left_side)
   -- determine the position and flipping properties
+  local pos_x, scale
   if left_side then
-    local pos_x = player.Position.X - 18
-    local scale = 1
+    pos_x = player.Position.X - 18
+    scale = 1
   else
-    local pos_x = player.Position.X + 18
-    local scale = -1
+    pos_x = player.Position.X + 18
+    scale = -1
   end
   local pos_y = player.Position.Y - 8
 
   -- create and add a new badeline dummy entity
   badeline = celeste.BadelineDummy(vector2(pos_x, pos_y))
-  badeline.Sprite.Scale.X = scale;
+  badeline.Sprite.Scale.X = scale
   getLevel():Add(badeline)
 
   -- play sound + effect
-  getLevel().Displacement:AddBurst(badeline.Center, 0.5, 8, 32, 0.5);
-  Audio.Play("event:/char/badeline/maddy_split", badeline.Position);
+  getLevel().Displacement:AddBurst(badeline.Center, 0.5, 8, 32, 0.5)
+  playSound("event:/char/badeline/maddy_split", badeline.Position)
 
   -- wait until the next frame so all that can take effect properly
   wait()
