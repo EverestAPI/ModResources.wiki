@@ -188,7 +188,7 @@ The following functions (adapted from the vanilla cutscene in the last checkpoin
 -- store the badeline entity outside the functions, so it can be accessed whenever necessary
 local badeline = nil
 
-function badeline_appears(left_side)
+local function badeline_appears(left_side)
   -- determine the position and flipping properties
   local pos_x, scale
   if left_side then
@@ -213,7 +213,7 @@ function badeline_appears(left_side)
   wait()
 end
 
-function badeline_vanishes()
+local function badeline_vanishes()
   -- tell the badeline entity to disappear
   badeline:Vanish()
   Input.Rumble(getEnum("Celeste.RumbleStrength", "Medium"), getEnum("Celeste.RumbleLength", "Medium"))
@@ -222,6 +222,21 @@ function badeline_vanishes()
 
   -- wait until the next frame
   wait()
+end
+
+function onBegin(room)
+  disableMovement()
+  badeline_appears()
+  say("EXAMPLE_CUTSCENE_DIALOG_1")
+  badeline_vanishes()
+end
+
+function onEnd(room, wasSkipped)
+  if badeline then
+    badeline:RemoveSelf()
+    badeline = nil
+  end
+  enableMovement()
 end
 ```
 
