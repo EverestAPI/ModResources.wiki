@@ -3,6 +3,8 @@ All code snippets here are free to use in your cutscenes and are released into t
 
 **This page is currently a work-in-progress!**
 
+[Jump to reusable helpers](#helpers)
+
 # Warm-up: Cutscene structure
 
 A cutscene is a `.lua` file placed within your packaged mod; its path should usually be `Assets/yournickname/yourmodname/cutscenename.lua`, for which you would enter `Assets/yournickname/yourmodname/cutscenename` into an entity's parameters.
@@ -430,3 +432,18 @@ end
 # Adding entities to the level
 
 <!-- TODO -->
+
+# Helpers
+
+```lua
+-- Play a player animation with optional duration
+-- Player animations are defined in `Celeste/Content/Graphics/Sprites.xml`
+function playSprite(sprite, duration)
+    player.DummyAutoAnimate = false
+    player.Sprite:Play(sprite, false, false)
+    if (duration) then
+        wait(duration)
+        player.DummyAutoAnimate = true
+    end
+end
+```
