@@ -447,3 +447,19 @@ function playSprite(sprite, duration)
     end
 end
 ```
+
+```lua
+-- summon a Theo NPC
+    theo = NPC(player.Position - vector2(16, 0))
+    local sprite = SpriteBank:Create("theo")
+    theo:Add(sprite)
+    
+    theo.IdleAnim = "idle"
+    theo.MoveAnim = "walk"
+    theo.Maxspeed = 48
+    theo.MoveY = false
+
+    sprite:Play("wakeup", false, false)
+
+    getRoom():Add(theo)
+```
