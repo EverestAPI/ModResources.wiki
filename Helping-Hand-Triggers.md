@@ -148,6 +148,23 @@ skippy_dialog_cutscene=
 
 For accessibility reasons, auto-skipping can be disabled in Mod Options, by turning on **Disable Dialogue Auto Skip**.
 
+#### Using custom fonts in Lua Cutscenes
+
+You can display dialogue with a custom font in a Lua cutscene, in a similar way as the `say` command, by doing this:
+```lua
+local luaCutscenesUtils = require("#Celeste.Mod.MaxHelpingHand.Module.LuaCutscenesUtils")
+
+coroutine.yield(luaCutscenesUtils.SayWithDifferentFont("max480_testmap_comicsans", "max480_dialog"))
+```
+
+You can also make the player pick a choice with a custom font, like the `choice` command, by doing this:
+```lua
+local luaCutscenesUtils = require("#Celeste.Mod.MaxHelpingHand.Module.LuaCutscenesUtils")
+
+coroutine.yield(luaCutscenesUtils.ChoiceWithDifferentFont("max480_testmap_comicsans", "max480_choice1", "max480_choice2", "max480_choice3"))
+local choiceIndex = luaCutscenesUtils.GetChoice()
+```
+
 ## Audio
 
 ### Persistent Music Fade
