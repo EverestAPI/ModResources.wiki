@@ -21,7 +21,7 @@
   * [Disable Ice Physics](#disable-ice-physice)
   * [Activate Timed Touch Switches Timer](#activate-timed-touch-switches-timer)
   * [Instant Lava Blocker](#instant-lava-blocker)
-  * [Auto-Skip Dialog Cutscene](#auto-skip-dialog-cutscene)
+  * [Extended Dialog Cutscene](#extended-dialog-cutscene)
 * [Audio](#audio)
   * [Persistent Music Fade](#persistent-music-fade)
   * [Flag-Toggled Music Fade](#flag-toggled-music-fade)
@@ -102,9 +102,26 @@ This trigger works similarly to Everest's Lava Blocker Trigger. The difference i
 
 This trigger also works with Custom Rising Lava from Frost Helper, and with Sideways Lava.
 
-### Auto-Skip Dialog Cutscene
+### Extended Dialog Cutscene
 
-Works like a Dialog Cutscene from Everest, except you can make some dialog cutscenes skip themselves without the player pressing Confirm:
+Works like a Dialog Cutscene from Everest, except with 2 extra features.
+
+#### Custom Font
+
+You can **customize the font** used by the dialogue. You can use a vanilla font that isn't the one currently loaded, for example if you're using Japanese characters while the game's language is set to English:
+- `Noto Sans CJK SC Medium` is the Chinese font
+- `Noto Sans CJK JP Medium` is the Japanese font
+- `Noto Sans CJK KR Medium` is the Korean font
+- `Noto Sans Med` is the Russian font
+- `Renogare` is the font for other languages
+
+You can also use custom fonts. The [Font Generator](https://max480-random-stuff.appspot.com/celeste/font-generator) can help you convert any font into a format the game can read.
+
+Custom fonts go in the `Dialog/Fonts` folder of your mod, and you can find the expected value for the "Font" parameter in the *.fnt file, in the `face` field: `<info face="Noto Sans CJK JP Medium" ...>`. If you used the Font Generator, the value here will match the name of the font file you sent to it, without the extension (for example, if you sent `comic.ttf` to the Font Generator, the font name will be `comic`).
+
+#### Auto-skipping dialogue
+
+You can **make some dialog textboxes skip themselves** without the player pressing Confirm:
 - use `{trigger 0}` to enable auto-skipping
 - use `{trigger 1}` to disable it
 
