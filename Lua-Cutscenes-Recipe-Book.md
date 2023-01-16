@@ -449,8 +449,10 @@ end
 ```
 
 ```lua
--- summon a Theo NPC
-    theo = NPC(player.Position - vector2(16, 0))
+-- summon a Theo NPC at a position (e.g. `player.Position - vector2(16, 0)`
+function summonTheo(position)
+    theo = NPC(position)
+
     local sprite = SpriteBank:Create("theo")
     theo:Add(sprite)
     
@@ -462,4 +464,6 @@ end
     sprite:Play("wakeup", false, false)
 
     getRoom():Add(theo)
+    return theo
+end
 ```
