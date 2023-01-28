@@ -22,6 +22,7 @@
   * [Activate Timed Touch Switches Timer](#activate-timed-touch-switches-timer)
   * [Instant Lava Blocker](#instant-lava-blocker)
   * [Extended Dialog Cutscene](#extended-dialog-cutscene)
+  * [Set Custom Inventory](#set-custom-inventory)
 * [Audio](#audio)
   * [Persistent Music Fade](#persistent-music-fade)
   * [Flag-Toggled Music Fade](#flag-toggled-music-fade)
@@ -164,6 +165,14 @@ local luaCutscenesUtils = require("#Celeste.Mod.MaxHelpingHand.Module.LuaCutscen
 coroutine.yield(luaCutscenesUtils.ChoiceWithDifferentFont("max480_testmap_comicsans", "max480_choice1", "max480_choice2", "max480_choice3"))
 local choiceIndex = luaCutscenesUtils.GetChoice()
 ```
+
+### Set Custom Inventory
+
+A trigger that allows you to set each inventory property, in order to get combinations that are absent from vanilla. You can change:
+- the amount of dashes Madeline has
+- whether dream blocks are unlocked or not
+- whether Madeline's dash refills on ground
+- whether Madeline has a backpack (purely visual)
 
 ## Audio
 
