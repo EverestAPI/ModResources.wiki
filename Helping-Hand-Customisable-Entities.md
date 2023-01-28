@@ -9,6 +9,7 @@
   * [Secret Berry](#secret-berry)
   * [Golden Strawberry with Custom Conditions](#golden-strawberry-with-custom-conditions)
   * [Flag Badeline Chaser](#flag-badeline-chaser)
+  * [Reskinnable Touch Switches and Reskinnable Switch Gates](#reskinnable-touch-switches-and-reskinnable-switch-gates)
 * [Visual](#visual)
   * [Reskinnable Star Track/Rotate Spinner](#reskinnable-star-track-and-rotate-spinner)
   * [Reskinnable Swap Blocks and Reskinnable Kevins](#reskinnable-swap-blocks-and-reskinnable-kevins)
@@ -48,6 +49,14 @@ A golden berry that can appear even if the player didn't finish the map, didn't 
 ### Flag Badeline Chaser
 
 A Badeline chaser that will not start until a session flag is enabled, and that will vanish if this flag is disabled. (It will not come back if you enable the flag again after that!)
+
+### Reskinnable Touch Switches and Reskinnable Switch Gates
+
+**Reskinnable Touch Switches** allow you to change the icon, border and color of your touch switches.
+
+[The block texture of vanilla switch gates can be replaced without using any helper](https://github.com/EverestAPI/Resources/wiki/Reskinning-Entities#switch-gates), but if you want to modify the icon and/or recolor it, you can use **Reskinnable Switch Gates** instead.
+
+These touch switches and switch gates **work exactly like vanilla ones**, and you can use vanilla ones and reskinnable ones together, since they're just a reskin. If you need more than that, for example multiple groups of touch switches and switch gates in the same room, look into [**Flag Touch Switches and Flag Switch Gates**](https://github.com/EverestAPI/ModResources/wiki/Helping-Hand-Entities#flag-touch-switches-and-flag-switch-gates) instead.
 
 ## Visual
 
