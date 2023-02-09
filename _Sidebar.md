@@ -25,3 +25,6 @@
 [Helping Hand Triggers](Helping-Hand-Triggers)  
 [Helping Hand Customisable Stylegrounds](Helping-Hand-Customisable-Stylegrounds)  
 [Helping Hand Extra Features](Helping-Hand-Extra-Features)  
+
+## Lua Cutscenes
+[Lua Cutscenes Recipe Book](Lua-Cutscenes-Recipe-Book)
