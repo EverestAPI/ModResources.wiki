@@ -170,6 +170,24 @@ The helper also comes with a Custom Tutorial Bird preset to tell the player abou
 
 Decals that only show up when a flag is active or inactive. You can give it an "appear" and a "disappear" animation as well.
 
+You can either set up the animation paths in the entity properties, or use the version "from XML" for more customization, by defining your animations in your map's Sprites.xml. Here is an example that makes the bird fly in place when the flag is enabled, or being on the ground with a random peck animation when it is disabled:
+```xml
+  <flaggy_bird path="characters/bird/">
+    <Origin x="16" y="24"/>
+
+    <Anim id="disabled" path="crow" delay="1" frames="0" goto="disabled,disabled_peck"/>
+    <Anim id="disabled_peck" path="crow" delay="0.08" frames="14-26" goto="disabled"/>
+    <Anim id="appear" path="crow" delay="0.08" frames="29-35" goto="enabled"/>
+    <Loop id="enabled" path="fly" delay="0.1" frames="3,0-2"/>
+    <Anim id="disappear" path="hover" delay="0.10" frames="0-5" />
+  </flaggy_bird>
+```
+
+- When the decal **spawns**, `disabled` or `enabled` is played depending on the state of the flag.
+- When the flag is **disabled** while in the room, the `disappear` animation is played. When it is done, or if there is no `disappear` animation, the `disabled` animation is played.
+- When the flag is **enabled** while in the room, the `appear` animation is played. If it does not exist, `enabled` is played directly instead.
+- If you want the decal to be invisible when the flag is disabled, you can omit the `disabled` animation. In that case, the decal will be hidden instead of playing that animation.
+
 ### Hints Flag Controller
 
 Sets a flag when the Hint button is held (by default H on keyboard, Right Shoulder on controller), and unsets it when the button is not held anymore. This is the same button as the one used by Hint Decals. This can be used to trigger other arbitrary entities.
