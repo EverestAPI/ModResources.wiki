@@ -100,6 +100,8 @@ This is the Custom Memorial from Everest, but with an extra "dreaming" option al
 
 A customizable version of the memo you find in Oshiro's hotel. You can change the sprite of the paper, and the text displayed on the memo. You can give it a paper sprite with a different height if you want, allowing for shorter or longer text. You can also set it to activate a flag when the cutscene is over, and to display dialogue before and/or after seeing the memo.
 
+If you want the memo to show up when a **flag** is activated rather than by talking to it, check the **Custom Chapter 3 Memo on Flag Controller** entity instead.
+
 ### Reskinnable Crystal Heart
 
 A crystal heart that can use any sprite from Sprites.xml: that means you are able to use any of the vanilla colors, or use your own sprites by creating a custom Sprites.xml for your map. You can also disable "ghost" sprites (so that the heart looks the same no matter if collected or not), change the particle colors, or make the heart set a session flag when collected.
