@@ -109,4 +109,4 @@ A crystal heart that can use any sprite from Sprites.xml: that means you are abl
 
 ### Bee Fireball
 
-Fireballs, reskinned to look like bees. They don't emit sounds or particles, and have a turnaround animation when they change directions.
+Fireballs, reskinned to look like bees. They don't emit sounds or particles, and have a turnaround animation when they change directions. Made for Strawberry Jam.
