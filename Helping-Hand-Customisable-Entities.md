@@ -21,6 +21,7 @@
   * [Custom Memorial with Dreaming Option](#custom-memorial-with-dreaming-option)
   * [Custom Chapter 3 Memo](#custom-chapter-3-memo)
   * [Reskinnable Crystal Heart](#reskinnable-crystal-heart)
+  * [Bee Fireball](#bee-fireball)
 
 </details>
 
@@ -105,3 +106,7 @@ If you want the memo to show up when a **flag** is activated rather than by talk
 ### Reskinnable Crystal Heart
 
 A crystal heart that can use any sprite from Sprites.xml: that means you are able to use any of the vanilla colors, or use your own sprites by creating a custom Sprites.xml for your map. You can also disable "ghost" sprites (so that the heart looks the same no matter if collected or not), change the particle colors, or make the heart set a session flag when collected.
+
+### Bee Fireball
+
+Fireballs, reskinned to look like bees. They don't emit sounds or particles, and have a turnaround animation when they change directions.
