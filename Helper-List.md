@@ -11,6 +11,6 @@ Documentation: https://github.com/EverestAPI/CelesteCollabUtils2/blob/master/DOC
 ### Contort Helper
 Download: https://gamebanana.com/mods/53701
 
-### max480's Helping Hand
+### Maddie's Helping Hand
 Download: https://gamebanana.com/mods/53687  
-Documentation: https://github.com/max4805/MaxHelpingHand#readme  
+Documentation: https://github.com/maddie480/MaddieHelpingHand#readme  
