@@ -10,7 +10,7 @@
 
 </details>
 
-This page lists all features from max480's Helping Hand that are not entities, triggers or effects.
+This page lists all features from Maddie's Helping Hand that are not entities, triggers or effects.
 
 ## Animated Parallax Stylegrounds
 
@@ -57,10 +57,10 @@ If your map is in `Maps/yourmapfoldername/map.bin`, put the strawberry image to 
 
 The wipe is the animation that is played to fade the screen out, most frequently when Madeline dies.
 
-If you have a series of 1920x1080 PNG files in black and white (or black and transparent), you can turn it into a custom wipe. [Visit this website for instructions!](https://max480.ovh/celeste/wipe-converter)
+If you have a series of 1920x1080 PNG files in black and white (or black and transparent), you can turn it into a custom wipe. [Visit this website for instructions!](https://maddie480.ovh/celeste/wipe-converter)
 
 ## Map Comments
 
 You can place an entity called "Comment" on your map in order to take notes. You can either see the comment you made by right-clicking it, or have it directly displayed on the map.
 
-This entity will have no effect in-game, and when distributing your map, you don't need to list max480's Helping Hand as a dependency, unless you use other things from the helper as well: if the player does not have it, they will only get warnings in their logs.
+This entity will have no effect in-game, and when distributing your map, you don't need to list Maddie's Helping Hand as a dependency, unless you use other things from the helper as well: if the player does not have it, they will only get warnings in their logs.
