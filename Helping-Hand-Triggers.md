@@ -116,7 +116,7 @@ You can **customize the font** used by the dialogue. You can use a vanilla font 
 - `Noto Sans Med` is the Russian font
 - `Renogare` is the font for other languages
 
-You can also use custom fonts. The [Font Generator](https://max480.ovh/celeste/font-generator) can help you convert any font into a format the game can read.
+You can also use custom fonts. The [Font Generator](https://maddie480.ovh/celeste/font-generator) can help you convert any font into a format the game can read.
 
 Custom fonts go in the `Dialog/Fonts` folder of your mod, and you can find the expected value for the "Font" parameter in the *.fnt file, in the `face` field: `<info face="Noto Sans CJK JP Medium" ...>`. If you used the Font Generator, the value here will match the name of the font file you sent to it, without the extension (for example, if you sent `comic.ttf` to the Font Generator, the font name will be `comic`).
 
@@ -155,14 +155,14 @@ You can display dialogue with a custom font in a Lua cutscene, in a similar way 
 ```lua
 local luaCutscenesUtils = require("#Celeste.Mod.MaxHelpingHand.Module.LuaCutscenesUtils")
 
-coroutine.yield(luaCutscenesUtils.SayWithDifferentFont("max480_testmap_comicsans", "max480_dialog"))
+coroutine.yield(luaCutscenesUtils.SayWithDifferentFont("maddie480_testmap_comicsans", "maddie480_dialog"))
 ```
 
 You can also make the player pick a choice with a custom font, like the `choice` command, by doing this:
 ```lua
 local luaCutscenesUtils = require("#Celeste.Mod.MaxHelpingHand.Module.LuaCutscenesUtils")
 
-coroutine.yield(luaCutscenesUtils.ChoiceWithDifferentFont("max480_testmap_comicsans", "max480_choice1", "max480_choice2", "max480_choice3"))
+coroutine.yield(luaCutscenesUtils.ChoiceWithDifferentFont("maddie480_testmap_comicsans", "maddie480_choice1", "maddie480_choice2", "maddie480_choice3"))
 local choiceIndex = luaCutscenesUtils.GetChoice()
 ```
 
