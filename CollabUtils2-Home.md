@@ -1,13 +1,22 @@
-# What is [CollabUtils2](https://gamebanana.com/mods/53704)?
+# Collab Utils 2 Documentation
 
 The collab utils have a few entities that come in handy when making a collab, or any map with a similar structure, with hubs giving access to maps.
 But they also come with some _extra behavior_ that requires you to follow a certain structure to make everything work as intended.
 
-This wiki will explain you how to set up that structure and how the entities work. **Please read it before asking questions!** Maybe the answers are in there.
+This doc will explain you how to set up that structure and how the entities work. **Please read it before asking questions!** Maybe the answers are in there. :sweat_smile:
 
-If anything is wrong or unclear, yell at max480 (max480#4596 on [the Celeste Discord](https://discord.gg/celeste)) about that.
+If anything is wrong or unclear, yell at Maddie (maddie480#4596 on [the Celeste Discord](https://discord.gg/celeste)) about that.
 
-## Setting up your Mod as a Collab
+## Table of Contents
+
+- [Setting up your mod as a collab](#setting-up-your-mod-as-a-collab)
+- [Map Metadata](#map-metadata)
+  - [Randomized session flags ("weather")](#randomized-session-flags-weather)
+  - [Stickers on the journal](#stickers-on-the-journal)
+- [Lazy Loading](#lazy-loading)
+- ["Learn" tab in the chapter panel with gym teleports](learn-tab-in-the-chapter-panel-with-gym-teleports)
+
+## Setting up your mod as a collab
 
 _You will need a mod folder for this. Head to the [Mod Structure page on the Everest wiki](https://github.com/EverestAPI/Resources/wiki/Mod-Structure) if you don't have that yet._
 
@@ -83,9 +92,11 @@ Maps/
             4-Winter.bin
 ```
 
-- When in a lobby, **session flags will be set for every map the player has beaten in this lobby**. These flags are named `CollabUtils2_MapCompleted_{binname}`. In the example above, if you beat map3, the session flag `CollabUtils2_MapCompleted_map3` will be set when you enter the `2-Summer` lobby. For example, you can use this to make stylegrounds (dis)appear, or to trigger flag-controlled entities like flag switch gates (from max480's Helping Hand) or flag temple gates (from Pandora's Box), allowing you to open/close paths.
+- When in a lobby, **session flags will be set for every map the player has beaten in this lobby**. These flags are named `CollabUtils2_MapCompleted_{binname}`. In the example above, if you beat map3, the session flag `CollabUtils2_MapCompleted_map3` will be set when you enter the `2-Summer` lobby. For example, you can use this to make stylegrounds (dis)appear, or to trigger flag-controlled entities like flag switch gates (from Maddie's Helping Hand) or flag temple gates (from Pandora's Box), allowing you to open/close paths.
 
 ## Map Metadata
+
+### Randomized session flags ("weather")
 
 Collab Utils allow you to set randomized session flags in your map meta.yaml:
 ```yaml
@@ -95,16 +106,69 @@ CollabUtilsRandomizedFlags:
 ```
 With that setup, when entering the map, flag1 will have a 50% chance to be set, and flag2 will have a 20% chance to be set. **Both cannot be set at the same time**: in that example, that means there is a 30% chance no flag will be set.
 
+### Stickers on the journal
+
+You can add stickers on the journal front page by adding the following to your **lobby's** meta.yaml:
+```yaml
+Stickers:
+  - Path: some/unique/path
+    FinishedMaps:
+      - foldername/mapname1
+      - foldername/mapname2
+    X: 150
+    Y: 150
+    Scale: 1.5 # optional
+    Rotation: -20 # optional
+```
+
+This configuration will make the sticker at `Graphics/Atlases/Stickers/some/unique/path.png` appear on the journal front page at (150, 150) with 1.5x scale and -20 degrees rotation, if you finished foldername/mapname1 **and** foldername/mapname2.
+
 ## Lazy Loading
 
 Lazy Loading is useful for large collabs, to prevent the game from loading all of your mod's graphics, and instead only load what is required for the map you are playing.
 
-You can enable Lazy Loading for your mod by creating an empty `CollabUtils2LazyLoading.txt` file at the root of your mod, next to `everest.yaml`.
+You can set up Lazy Loading for your mod by creating a `CollabUtils2LazyLoading.yaml` file at the root of your mod, next to `everest.yaml`, that should look like this:
 
-By doing that and restarting the game, **gameplay sprites that are included in your mod will not be loaded on startup anymore**, speeding up the startup by a fair bit. Instead, textures will be loaded **when you run into them in-game**. This has a drawback though: loading the texture takes a bit of time, which can cause stutters during gameplay.
+```yaml
+Enable: true
+ExcludedPrefixes:
+    Gui:
+        - MyCollab/DoNotLazyLoad/
+    Gameplay:
+        - decals/DoNotLazyLoad/
+```
+
+The prefixes you list (relative to `Graphics/Atlases/Gui` and `Graphics/Atlases/Gameplay`) are sprites that should **not** be lazily loaded (for example, because they are used in the overworld).
+
+By default, **all** Gameplay sprites are lazily loaded, and **all** Gui sprites **except** those located in `areas/`, `emoji/` and `CollabUtils2/skulls/` are lazily loaded (those are commonly used outside of maps). If you don't need to exclude any more sprites than that, you can omit `ExcludedPrefixes` entirely!
+
+By doing that and restarting the game, the sprites that are set to be lazily loaded **will not be loaded on startup anymore**, speeding up the startup by a fair bit. Instead, textures will be loaded **when you run into them in-game**. This has a drawback though: loading the texture takes a bit of time, which can cause stutters during gameplay.
 
 To help mitigate this, Collab Utils collects the list of textures it lazily loaded and saves them, so that next time you enter the map, **they are loaded when you enter the map instead**. No more stutter during gameplay! That list of textures is saved when you **leave** the map, in a file ending with `.texturecache.txt` in `Mods/Cache/CollabUtils2`.
 
 But you probably don't want gameplay to be stuttery the first time players play each map! To prevent that, **you should ship the .texturecache.txt files with your maps**. You just need to move the files out of your Cache folder and to put them next to your map bins. You should play through the map in order to see every texture (including secrets) before doing that.
 
 Note that if some textures are missing from the `.texturecache.txt` file you shipped with the map, Collab Utils will create the `.texturecache.txt` file in `Mods/Cache/CollabUtils2` again, and you will find a warning in log.txt saying: `Found X lazily loaded texture(s)! Saving them at [path].` This file only contains missing textures, so in order to add them to the `.texturecache.txt` file that ships with your mod, you should merge the files, rather than replacing the one shipping with your mod.
+
+## "Learn" tab in the chapter panel with gym teleports
+
+You can add a second tab to your collab maps in the lobby, that lists the tech used in a map and allows the player to teleport to a room teaching it:
+
+![image](https://cdn.discordapp.com/attachments/445236692136230943/1045411274881761390/image.png)
+
+Here is how you can do this:
+
+### Making the gym
+
+- Make a separate bin for the gyms, putting it in the `0-Gyms` folder: refer to [above](#some-extra-features-depending-on-folder-structure) for more details.
+- Make one room per tech you want to teach, and put an **Exit From Gym Trigger** at the end of them. This brings up the chapter panel of the map the player was originally entering, similar to the Chapter Panel Trigger, and this allows them to either pick another tech, enter the map, or return to the lobby.
+- Put a **Gym Marker** in the room (this is an invisible entity), and change its settings to designate a difficulty and give the tech a name (only use letters, numbers and _ in that name!).
+
+### Setting up the chapter panel visuals
+
+- Put the **image to display for the tech in the chapter panel** in `Graphics/Atlases/Checkpoints/{CollabName}/Gyms/{TechName}.png`.
+- Add the **name of the tech** in your `English.txt`: `{CollabName}_gym_{TechName}_name= The Tech Name`
+
+### Listing tech used in each map
+
+In order to make the "Learn" tab with the tech list show up in the chapter panel, just fill out the "Tech" option of the Chapter Panel Trigger. Separate the tech names with commas, and don't put spaces: `wavedash,wallbounce`.
