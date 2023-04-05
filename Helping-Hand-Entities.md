@@ -126,7 +126,7 @@ No Dash Refill Springs are springs that don't give your dash back when you use t
 
 Balls that explode when touching crystal spinners of the color you specify, breaking the spinner they touched and all the spinners connected to it. They have the same physics as Theo crystals.
 
-_This entity was done as a request in June 2020, but was never put into use and had no sprite made for it. As such, the entity is provided with a placeholder sprite, and you should replace it with your own. If you are interested in making a proper default sprite, let max480 know!_
+_This entity was done as a request in June 2020, but was never put into use and had no sprite made for it. As such, the entity is provided with a placeholder sprite, and you should replace it with your own. If you are interested in making a proper default sprite, let Maddie know!_
 
 ### Flag Pickups
 
@@ -278,7 +278,7 @@ This controller can also be made to toggle / activate the flag after the button 
 
 ### Set Flag On Action Controller
 
-This controller sets a flag when the player stands on the ground, is in mid-air, is climbing, is dashing or is swimming, and unsets it when they are done doing so. This allows you to make extra things happen when they do that. _If you need more actions, send max480 a request on Discord or in GameBanana comments!_
+This controller sets a flag when the player stands on the ground, is in mid-air, is climbing, is dashing or is swimming, and unsets it when they are done doing so. This allows you to make extra things happen when they do that. _If you need more actions, send Maddie a request on Discord or in GameBanana comments!_
 
 ### Expand Trigger Controller
 
