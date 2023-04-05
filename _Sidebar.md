@@ -19,7 +19,7 @@
 [Contort Entities](Contort-Entities)  
 [Contort Triggers](Contort-Triggers)  
 
-## max480's Helping Hand
+## Maddie's Helping Hand
 [Helping Hand Entities](Helping-Hand-Entities)  
 [Helping Hand Customisable Entities](Helping-Hand-Customisable-Entities)  
 [Helping Hand Triggers](Helping-Hand-Triggers)  
