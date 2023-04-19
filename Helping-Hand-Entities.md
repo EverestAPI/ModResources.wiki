@@ -293,7 +293,9 @@ Drop this controller on a trigger, and it will be extended to cover the entire s
 
 ### Disable Controls Controller
 
-When in a room with this controller, select controls are disabled and will have no effect. You can pick between up, down, left, right, grab, jump and dash. (The "dash" option affects both dashing and crouch dashing. If you want to disable the crouch dash bind, this is not the entity you are looking for!)
+When in a room with this controller, select controls are disabled and will have no effect. You can pick between up, down, left, right, grab, jump and dash.
+
+The "dash" option affects both dashing and crouch dashing. If you want to only disable the crouch dash bind, this is not the entity you are looking for!
 
 ## NPCs
 
