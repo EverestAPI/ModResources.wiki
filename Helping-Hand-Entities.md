@@ -26,6 +26,7 @@
 	 * [Save File Strawberry Gates (requires Lunatic Helper)](#save-file-strawberry-gates-requires-lunatic-helper)
   * [Decorative and Tutorial](#decorative-and-tutorial)
 	 * [Custom Tutorials with No Bird](#custom-tutorials-with-no-bird)
+	 * [Fancy Text Tutorials](#fancy-text-tutorials)
 	 * [Hint Decals](#hint-decals)
 	 * [Hints Flag Controller](#hints-flag-controller)
 	 * [Glass Exit Blocks](#glass-exit-blocks)
@@ -51,6 +52,7 @@
 	 * [Set Flag On Button Press Controller](#set-flag-on-button-press-controller)
 	 * [Set Flag On Action Controller](#set-flag-on-action-controller)
 	 * [Expand Trigger Controller](#expand-trigger-controller)
+	 * [Disable Controls Controller](#disable-controls-controller)
   * [NPCs](#npcs)
 	 * [More Custom NPC](#more-custom-npc)
 	 * [Custom NPC with XML](#custom-npc-with-xml)
@@ -159,6 +161,11 @@ They look and behave just like the Strawberry Gates from [Lunatic Helper](https:
 ### Custom Tutorials with No Bird
 
 Like the Custom Bird Tutorial from Everest... but without the bird, just with the bubble. You can use it with a decal to make something else "talk" for example. You can also make the bubble point in any of the 4 directions, or remove the pointer entirely and turn the bubble into a rectangle! Can be used with Custom Tutorial Bird Triggers to show or hide the bubble.
+
+### Fancy Text Tutorials
+
+Like the Custom Bird Tutorial with No Bird above, this is a floating bubble that can be used for tutorials. The difference is, instead of displaying a title followed by controls, it displays arbitrary text that supports formatting like regular dialogue! So you can use colored or floaty text for example, and insert line breaks. You can also change the size of the font. Can be used with Custom Tutorial Bird Triggers to show or hide the bubble.
+
 
 ### Hint Decals
 
@@ -283,6 +290,10 @@ This controller sets a flag when the player stands on the ground, is in mid-air,
 ### Expand Trigger Controller
 
 Drop this controller on a trigger, and it will be extended to cover the entire screen in-game. This can be useful to keep your map tidy in the editor, as triggers covering the entire screen can be annoying.
+
+### Disable Controls Controller
+
+When in a room with this controller, select controls are disabled and will have no effect. You can pick between up, down, left, right, grab, jump and dash. (The "dash" option affects both dashing and crouch dashing. If you want to disable the crouch dash bind, this is not the entity you are looking for!)
 
 ## NPCs
 
