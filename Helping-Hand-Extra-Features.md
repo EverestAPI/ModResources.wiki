@@ -7,6 +7,7 @@
   * [Reskinning Strawberries in Menus](#reskinning-strawberries-in-menus)
   * [Custom Wipes](#custom-wipes)
   * [Map Comments](#map-comments)
+  * [Custom Chapter Number](#custom-chapter-number)
 
 </details>
 
@@ -66,3 +67,14 @@ If you have a series of 1920x1080 PNG files in black and white (or black and tra
 You can place an entity called "Comment" on your map in order to take notes. You can either see the comment you made by right-clicking it, or have it directly displayed on the map.
 
 This entity will have no effect in-game, and when distributing your map, you don't need to list Maddie's Helping Hand as a dependency, unless you use other things from the helper as well: if the player does not have it, they will only get warnings in their logs.
+
+## Custom Chapter Number
+
+If you have Maddie's Helping Hand installed, you can change the line above the chapter name in the chapter panel, that usually shows the chapter number. To do this, if your map is in `Maps/foldername/mapname.bin`, add a dialog key to your `English.txt` named `maddiehelpinghand_chapternumber_foldername_mapname`. For example, for a map located at `Maps/max480/18-switchybois2.bin`, adding this line to `English.txt`:
+```
+maddiehelpinghand_chapternumber_max480_18_switchybois2= Switchy Switchy Chapter
+```
+
+gives this result:
+
+![image](https://github.com/EverestAPI/ModResources/assets/52103563/ffcb3043-ee4e-4a6e-b3e7-d0eb22a942e6)
