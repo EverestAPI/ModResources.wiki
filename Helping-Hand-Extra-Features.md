@@ -51,7 +51,9 @@ There are some quirks to take into account though:
 
 This allows you to reskin the strawberry on chapter cards or in the pause menu.
 
-If your map is in `Maps/yourmapfoldername/map.bin`, put the strawberry image to use in `Graphics/Atlases/Gui/MaxHelpingHand/yourmapfoldername/strawberry.png`. To reskin the golden berry icon, do the same, but name the file `goldberry.png` instead. (You can reskin the strawberry in the level itself by using Sprites.xml, [check the wiki for that](https://github.com/EverestAPI/Resources/wiki/Reskinning-Entities#reskinning-entities-through-spritesxml).)
+If your map is in `Maps/yourmapfoldername/mapfilename.bin`, put the strawberry image to use in `Graphics/Atlases/Gui/MaxHelpingHand/yourmapfoldername/mapfilename_strawberry.png`. To reskin the golden berry icon, do the same, but name the file `mapfilename_goldberry.png` instead. To apply the reskin to the entire `yourmapfoldername` campaign, you can put the icons in `Graphics/Atlases/Gui/MaxHelpingHand/yourmapfoldername/strawberry.png` and `goldberry.png`.
+
+You can reskin the strawberry in the level itself by using Sprites.xml, [check the wiki for that](https://github.com/EverestAPI/Resources/wiki/Reskinning-Entities#reskinning-entities-through-spritesxml).
 
 ## Custom Wipes
 
