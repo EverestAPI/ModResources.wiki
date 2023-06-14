@@ -44,8 +44,7 @@ This allows you to have a parallax styleground that renders in high resolution (
 In order to make a parallax render in high definition, you just have to place it in `Graphics/Atlases/Gameplay/bgs/MaxHelpingHand/hdParallax/YourModName/bgName.png`, and to add it to your map like you would add any other parallax styleground.
 
 There are some quirks to take into account though:
-- only background HD stylegrounds are supported (for now), checking the "foreground" checkbox will make it disappear.
-- HD stylegrounds will render behind everything else, including other stylegrounds. (This is because the entire gameplay is on a 320x180 "layer", so inserting a HD styleground in there would require changing how level rendering works, as opposed to just rendering a styleground behind gameplay.)
+- Depending on whether the styleground is set to be in the background or in the foreground, it will render **behind or above everything else, including other stylegrounds**. This is because the entire gameplay is on a 320x180 "layer", so inserting a HD styleground in there would require changing how level rendering works, as opposed to just rendering a styleground behind/above gameplay.
 - you might need to multiply X/Y and Scroll X / Scroll Y values by 6 compared to what you usually type, since 1920x1080 is 6 times 320x180.
 
 ## Reskinning Strawberries in Menus
