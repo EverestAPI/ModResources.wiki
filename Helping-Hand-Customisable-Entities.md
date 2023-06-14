@@ -56,7 +56,7 @@ A Badeline chaser that will not start until a session flag is enabled, and that 
 
 A Lightning Breaker Box that sets a flag when it is broken.
 
-You can also customize how many hits it takes to break the box, whether it is floaty and whether it refills your dash when broken. It also has reskinning options: you can recolor the particles it emits, and make it use any sprite in your map's `Sprites.xml`.
+You can customize how many hits it takes to break the box, whether it is floaty and whether it refills your dash when broken. It also has reskinning options: you can recolor the particles it emits, and make it use any sprite from your map's `Sprites.xml` (if it has the same animations as the vanilla breaker box).
 
 ### Reskinnable Touch Switches and Reskinnable Switch Gates
 
