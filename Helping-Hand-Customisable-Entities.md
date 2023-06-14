@@ -9,6 +9,7 @@
   * [Secret Berry](#secret-berry)
   * [Golden Strawberry with Custom Conditions](#golden-strawberry-with-custom-conditions)
   * [Flag Badeline Chaser](#flag-badeline-chaser)
+  * [Flag Breaker Box](#flag-breaker-box)
   * [Reskinnable Touch Switches and Reskinnable Switch Gates](#reskinnable-touch-switches-and-reskinnable-switch-gates)
 * [Visual](#visual)
   * [Reskinnable Star Track/Rotate Spinner](#reskinnable-star-track-and-rotate-spinner)
@@ -50,6 +51,12 @@ A golden berry that can appear even if the player didn't finish the map, didn't 
 ### Flag Badeline Chaser
 
 A Badeline chaser that will not start until a session flag is enabled, and that will vanish if this flag is disabled. (It will not come back if you enable the flag again after that!)
+
+### Flag Breaker Box
+
+A Lightning Breaker Box that sets a flag when it is broken.
+
+You can also customize how many hits it takes to break the box, whether it is floaty and whether it refills your dash when broken. It also has reskinning options: you can recolor the particles it emits, and make it use any sprite in your map's `Sprites.xml`.
 
 ### Reskinnable Touch Switches and Reskinnable Switch Gates
 
