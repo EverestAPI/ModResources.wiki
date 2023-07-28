@@ -9,6 +9,7 @@
   * [Madeline Silhouette](#madeline-silhouette)
   * [Madeline Ponytail](#madeline-ponytail)
   * [Set Bloom Base Trigger, Set Bloom Strength Trigger and Set Darkness Alpha Trigger](#set-bloom-base-trigger-set-bloom-strength-trigger-and-set-darkness-alpha-trigger)
+  * [Bloom Base Fade Trigger, Bloom Strength Fade Trigger and Darkness Alpha Fade Trigger](#bloom-base-fade-trigger-bloom-strength-fade-trigger-and-darkness-alpha-fade-trigger)
 * [Camera](#camera)
   * [Camera Catchup Speed](#camera-catchup-speed)
   * [Flag-Toggled Camera](#flag-toggled-camera)
