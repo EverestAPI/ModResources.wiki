@@ -57,6 +57,10 @@ A trigger turning on another skin for Madeline, changing her hair color and appe
 
 Those 3 triggers simply set the values of bloom base, bloom strength and darkness alpha when Madeline enters them.
 
+### Bloom Base Fade Trigger, Bloom Strength Fade Trigger and Darkness Alpha Fade Trigger
+
+Same as above, but with a fade when Madeline walks through the trigger instead!
+
 ## Camera
 
 ### Camera Catchup Speed
