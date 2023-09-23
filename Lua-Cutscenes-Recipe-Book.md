@@ -204,7 +204,7 @@ local function badeline_appears(left_side)
 
   -- create and add a new badeline dummy entity
   badeline = celeste.BadelineDummy(vector2(pos_x, pos_y))
-  badeline.Sprite.Scale.X = scale
+  badeline.Sprite.Scale = vector2(scale, 1.0)
   getLevel():Add(badeline)
 
   -- play sound + effect
