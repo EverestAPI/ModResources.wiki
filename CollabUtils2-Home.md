@@ -154,7 +154,7 @@ Note that if some textures are missing from the `.texturecache.txt` file you shi
 
 You can add a second tab to your collab maps in the lobby, that lists the tech used in a map and allows the player to teleport to a room teaching it:
 
-![image](https://cdn.discordapp.com/attachments/445236692136230943/1045411274881761390/image.png)
+![image](https://github.com/EverestAPI/ModResources/assets/52103563/8918fffd-d0b8-477e-b944-b56d3a58ca7e)
 
 Here is how you can do this:
 
