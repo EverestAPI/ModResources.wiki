@@ -275,6 +275,10 @@ This is a controller (invisible on the map) that allows you to calculate a flag 
 
 This controller can set or unset a flag (or multiple of them) when the player enters the room it is in, or respawns in it. This is useful in (rare) cases where resetting a flag on respawn is necessary, and a flag trigger doesn't set the flag early enough after respawn.
 
+### Set Flag On Heart Collected Controller / Set Flag On Completion Controller / Set Flag On Full Clear Controller
+
+This controller can set a flag based on the completion of the current map on the save file: if they collected the crystal heart, if they completed the level already, and if they full cleared it (collected all collectables in one go).
+
 ### Set Flag On Button Press Controller
 
 This controller sets a flag when one of the button bindings is held (Jump, Grab, Dash etc) and unsets it when the button is released, allowing you to bind extra actions to those buttons.
