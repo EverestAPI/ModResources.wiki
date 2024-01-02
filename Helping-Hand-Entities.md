@@ -49,7 +49,7 @@
 	 * [Styleground Fade Controller](#styleground-fade-controller)
 	 * [Flag Logic Gate](#flag-logic-gate)
 	 * [Set Flag On Spawn Controller](#set-flag-on-spawn-controller)
-         * [Set Flag On Heart Collected Controller / Set Flag On Completion Controller / Set Flag On Full Clear Controller](#set-flag-on-heart-collected-controller--set-flag-on-completion-controller--set-flag-on-full-clear-controller)
+	 * [Set Flag On Heart Collected Controller / Set Flag On Completion Controller / Set Flag On Full Clear Controller](#set-flag-on-heart-collected-controller--set-flag-on-completion-controller--set-flag-on-full-clear-controller)
 	 * [Set Flag On Button Press Controller](#set-flag-on-button-press-controller)
 	 * [Set Flag On Action Controller](#set-flag-on-action-controller)
 	 * [Expand Trigger Controller](#expand-trigger-controller)
