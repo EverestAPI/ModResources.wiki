@@ -35,7 +35,7 @@ Frames: 0-5,6*4,9,8,7
 
 This means the example file plays frames in this order, at 2 frames per second: 0, 1, 2, 3, 4, 5, 6, 6, 6, 6, 9, 8, 7.
 
-Those steps also work with **Sine Parallax Stylegrounds** from [Flaglines And Such](https://gamebanana.com/mods/53762), if you want your animated stylegrounds to oscillate as well.
+Those steps also work with **Sine Parallax Stylegrounds** from [Flaglines And Such :link:](https://gamebanana.com/mods/53762), if you want your animated stylegrounds to oscillate as well.
 
 ## HD Parallax Stylegrounds
 
@@ -53,13 +53,13 @@ This allows you to reskin the strawberry on chapter cards or in the pause menu.
 
 If your map is in `Maps/yourmapfoldername/mapfilename.bin`, put the strawberry image to use in `Graphics/Atlases/Gui/MaxHelpingHand/yourmapfoldername/mapfilename_strawberry.png`. To reskin the golden berry icon, do the same, but name the file `mapfilename_goldberry.png` instead. To apply the reskin to the entire `yourmapfoldername` campaign, you can put the icons in `Graphics/Atlases/Gui/MaxHelpingHand/yourmapfoldername/strawberry.png` and `goldberry.png`.
 
-You can reskin the strawberry in the level itself by using Sprites.xml, [check the wiki for that](https://github.com/EverestAPI/Resources/wiki/Reskinning-Entities#reskinning-entities-through-spritesxml).
+You can reskin the strawberry in the level itself by using Sprites.xml, [check the wiki for that :link:](https://github.com/EverestAPI/Resources/wiki/Reskinning-Entities#reskinning-entities-through-spritesxml).
 
 ## Custom Wipes
 
 The wipe is the animation that is played to fade the screen out, most frequently when Madeline dies.
 
-If you have a series of 1920x1080 PNG files in black and white (or black and transparent), you can turn it into a custom wipe. [Visit this website for instructions!](https://maddie480.ovh/celeste/wipe-converter)
+If you have a series of 1920x1080 PNG files in black and white (or black and transparent), you can turn it into a custom wipe. [Visit this website for instructions! :link:](https://maddie480.ovh/celeste/wipe-converter)
 
 ## Map Comments
 
