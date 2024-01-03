@@ -13,7 +13,7 @@
   * [Reskinnable Touch Switches and Reskinnable Switch Gates](#reskinnable-touch-switches-and-reskinnable-switch-gates)
 * [Visual](#visual)
   * [Reskinnable Star Track/Rotate Spinner](#reskinnable-star-track-and-rotate-spinner)
-  * [Reskinnable Swap Blocks and Reskinnable Kevins](#reskinnable-swap-blocks-and-reskinnable-kevins)
+  * [Reskinnable Swap Block and Reskinnable Kevin](#reskinnable-swap-block-and-reskinnable-kevin)
   * [Customizable Glass Blocks](#customizable-glass-blocks)
   * [Custom Summit Checkpoints](#custom-summit-checkpoints)
   * [Reskinnable Floating Debris](#reskinnable-floating-debris)
