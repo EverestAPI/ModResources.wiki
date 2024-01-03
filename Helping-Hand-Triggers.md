@@ -121,7 +121,7 @@ You can **customize the font** used by the dialogue. You can use a vanilla font 
 - `Noto Sans Med` is the Russian font
 - `Renogare` is the font for other languages
 
-You can also use custom fonts. The [Font Generator](https://maddie480.ovh/celeste/font-generator) can help you convert any font into a format the game can read.
+You can also use custom fonts. The [Font Generator :link:](https://maddie480.ovh/celeste/font-generator) can help you convert any font into a format the game can read.
 
 Custom fonts go in the `Dialog/Fonts` folder of your mod, and you can find the expected value for the "Font" parameter in the *.fnt file, in the `face` field: `<info face="Noto Sans CJK JP Medium" ...>`. If you used the Font Generator, the value here will match the name of the font file you sent to it, without the extension (for example, if you sent `comic.ttf` to the Font Generator, the font name will be `comic`).
 
@@ -150,7 +150,7 @@ skippy_dialog_cutscene=
     This is looking pretty weird, isn't it?
 ```
 
-[Resulting cutscene](https://user-images.githubusercontent.com/52103563/208523381-7ebcdfaf-f8ee-4e7c-9962-68689bb7d84c.webm)
+[Resulting cutscene :link:](https://user-images.githubusercontent.com/52103563/208523381-7ebcdfaf-f8ee-4e7c-9962-68689bb7d84c.webm)
 
 For accessibility reasons, auto-skipping can be disabled in Mod Options, by turning on **Disable Dialogue Auto Skip**.
 
