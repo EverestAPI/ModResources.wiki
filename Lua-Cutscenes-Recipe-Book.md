@@ -49,9 +49,9 @@ You can define functions other than these, and call them whenever you want, in o
 
 ## Helper functions
 
-Lua Cutscenes provides many helper functions that let you do things in your cutscenes; a full list is available [here](https://maddie480.ovh/lua-cutscenes-documentation/modules/helper_functions.html), and the lua code those functions are written in is [here](https://github.com/Cruor/LuaCutscenes/blob/master/LuaCutscenes/Assets/LuaCutscenes/helper_functions.lua).
+Lua Cutscenes provides many helper functions that let you do things in your cutscenes; a full list is available [here :link:](https://maddie480.ovh/lua-cutscenes-documentation/modules/helper_functions.html), and the lua code those functions are written in is [here :link:](https://github.com/Cruor/LuaCutscenes/blob/master/LuaCutscenes/Assets/LuaCutscenes/helper_functions.lua).
 
-To call a function, for example [`setCameraOffset`](https://maddie480.ovh/lua-cutscenes-documentation/modules/helper_functions.html#helpers.setCameraOffset), you write the name of the function (you don't need to put `helpers`), followed by the list of arguments you want to give it, like this:
+To call a function, for example [`setCameraOffset` :link:](https://maddie480.ovh/lua-cutscenes-documentation/modules/helper_functions.html#helpers.setCameraOffset), you write the name of the function (you don't need to put `helpers`), followed by the list of arguments you want to give it, like this:
 
 ```lua
 function onBegin()
@@ -138,7 +138,7 @@ local calc = require("#monocle.calc")
 ```
 
 It's good practice to have all your `require` statements at the top of your cutscene file, outside of any functions.
-Some of these classes are already imported by the helper functions (see [here](https://github.com/Cruor/LuaCutscenes/blob/master/LuaCutscenes/Assets/LuaCutscenes/helper_functions.lua#L11))
+Some of these classes are already imported by the helper functions (see [here :link:](https://github.com/Cruor/LuaCutscenes/blob/master/LuaCutscenes/Assets/LuaCutscenes/helper_functions.lua#L11))
 
 Once you've done that, you can then call methods on the class:
 
@@ -167,7 +167,7 @@ function onBegin()
 end
 ```
 
-You can find a list of all the methods and fields of a class by [decompiling it](https://github.com/EverestAPI/Resources/wiki/Making-Code-Mods#reading-the-games-code) or looking at its metadata in an IDE.
+You can find a list of all the methods and fields of a class by [decompiling it :link:](https://github.com/EverestAPI/Resources/wiki/Making-Code-Mods#reading-the-games-code) or looking at its metadata in an IDE.
 Note that whether a method is marked as `public` or `private` is not relevant when using lua — you can call private methods and get private fields the same way as public ones.
 
 ## Static vs. Instance methods / fields
@@ -178,7 +178,7 @@ A static method or field exists on the _class_, like `calc.Circle` or `csharpVec
 
 ## Enums
 
-[Enum members](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/enum), for technical reasons, cannot be retrieved like normal static fields.
+[Enum members :link:](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/enum), for technical reasons, cannot be retrieved like normal static fields.
 Instead, you can use the `getEnum(enum, value)` helper function, called with the **full name** of the enum type and the name of the member you want.
 For example, to get `MoveBlock.Directions.Right`, you can use `getEnum("Celeste.MoveBlock.Directions", "Right")`.
 
@@ -256,7 +256,7 @@ In Monocle (the engine Celeste is built with), there's a concept of _coroutines_
 You can tell that a C# method can be made into a coroutine because it will return an `IEnumerator`.
 
 Additionally, the `onBegin` and `onTalk` functions are set up as coroutines, which means that they can be paused and resumed later.
-This is why only they can call functions like [`wait`](https://maddie480.ovh/lua-cutscenes-documentation/modules/helper_functions.html#helpers.wait) and [`say`](https://maddie480.ovh/lua-cutscenes-documentation/modules/helper_functions.html#helpers.say) ­— these functions need some way to pause the function and then resume it after the waiting or dialog is finished.
+This is why only they can call functions like [`wait` :link:](https://maddie480.ovh/lua-cutscenes-documentation/modules/helper_functions.html#helpers.wait) and [`say` :link:](https://maddie480.ovh/lua-cutscenes-documentation/modules/helper_functions.html#helpers.say) ­— these functions need some way to pause the function and then resume it after the waiting or dialog is finished.
 In addition to calling those helper functions, you can do things like calling other coroutines with `coroutine.yield`.
 
 ## `yield`
