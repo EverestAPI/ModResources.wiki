@@ -5,7 +5,7 @@ But they also come with some _extra behavior_ that requires you to follow a cert
 
 This doc will explain you how to set up that structure and how the entities work. **Please read it before asking questions!** Maybe the answers are in there. :sweat_smile:
 
-If anything is wrong or unclear, yell at Maddie (maddie480#4596 on [the Celeste Discord](https://discord.gg/celeste)) about that.
+If anything is wrong or unclear, yell at Maddie (maddie480 on [the Celeste Discord :link:](https://discord.gg/celeste)) about that.
 
 ## Table of Contents
 
@@ -18,7 +18,7 @@ If anything is wrong or unclear, yell at Maddie (maddie480#4596 on [the Celeste 
 
 ## Setting up your mod as a collab
 
-_You will need a mod folder for this. Head to the [Mod Structure page on the Everest wiki](https://github.com/EverestAPI/Resources/wiki/Mod-Structure) if you don't have that yet._
+_You will need a mod folder for this. Head to the [Mod Structure page on the Everest wiki :link:](https://github.com/EverestAPI/Resources/wiki/Mod-Structure) if you don't have that yet._
 
 For the collab utils to fully function, you should organize your map .bins for it to be recognized as a collab, and to associate the lobbies to the maps that are in it.
 
@@ -27,7 +27,7 @@ _Some features like speed berries don't require this, but if you plan to structu
 As an example, we will set up the _2021 Season Collab_, with 4 lobbies: Spring, Summer, Fall and Winter.
 
 1. Pick a unique name for your collab, preferably with just letters and numbers (no spaces or symbols). For example, _2021SeasonCollab_
-2. Get an everest.yaml file (check the [Mod Structure page](https://github.com/EverestAPI/Resources/wiki/Mod-Structure) if you don't know how to do that). Give your mod the `Name` you chose:
+2. Get an everest.yaml file (check the [Mod Structure page :link:](https://github.com/EverestAPI/Resources/wiki/Mod-Structure) if you don't know how to do that). Give your mod the `Name` you chose:
 ```yaml
 - Name: 2021SeasonCollab
   Version: 1.0.0
