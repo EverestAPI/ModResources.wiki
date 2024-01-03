@@ -62,9 +62,9 @@ You can customize how many hits it takes to break the box, whether it is floaty 
 
 **Reskinnable Touch Switches** allow you to change the icon, border and color of your touch switches.
 
-[The block texture of vanilla switch gates can be replaced without using any helper](https://github.com/EverestAPI/Resources/wiki/Reskinning-Entities#switch-gates), but if you want to modify the icon and/or recolor it, you can use **Reskinnable Switch Gates** instead.
+[The block texture of vanilla switch gates can be replaced without using any helper :link:](https://github.com/EverestAPI/Resources/wiki/Reskinning-Entities#switch-gates), but if you want to modify the icon and/or recolor it, you can use **Reskinnable Switch Gates** instead.
 
-These touch switches and switch gates **work exactly like vanilla ones**, and you can use vanilla ones and reskinnable ones together, since they're just a reskin. If you need more than that, for example multiple groups of touch switches and switch gates in the same room, look into [**Flag Touch Switches and Flag Switch Gates**](https://github.com/EverestAPI/ModResources/wiki/Helping-Hand-Entities#flag-touch-switches-and-flag-switch-gates) instead.
+These touch switches and switch gates **work exactly like vanilla ones**, and you can use vanilla ones and reskinnable ones together, since they're just a reskin. If you need more than that, for example multiple groups of touch switches and switch gates in the same room, look into [**Flag Touch Switches and Flag Switch Gates** :link:](https://github.com/EverestAPI/ModResources/wiki/Helping-Hand-Entities#flag-touch-switches-and-flag-switch-gates) instead.
 
 ## Visual
 
