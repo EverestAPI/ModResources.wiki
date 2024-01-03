@@ -80,8 +80,8 @@ Bumpers that rotate around a point. They can also attach to the object they rota
 
 Touch switches that activate a flag, and switch gates that listen to a flag. Check further in this readme for more details on their usage. You can also customize the delays for the flag switch gate, customize sounds, or make the gates come back to their initial position. Note that those have a lot of options, but the default values match vanilla, so you just have to adjust "Flag" as needed if you don't need much customization.
 
-  - When used alone, flag touch switches can be used to activate a flag when you collect all the switches in a group. _This allows, for example, to open a gate from [Pandora's Box](https://gamebanana.com/gamefiles/9518) with touch switches._
-  - When used alone, flag switch gates can be opened by activating a flag. _This allows, for example, to open a switch gate with a lever from [Pandora's Box](https://gamebanana.com/gamefiles/9518)._
+  - When used alone, flag touch switches can be used to activate a flag when you collect all the switches in a group. _This allows, for example, to open a gate from [Pandora's Box :link:](https://gamebanana.com/gamefiles/9518) with touch switches._
+  - When used alone, flag switch gates can be opened by activating a flag. _This allows, for example, to open a switch gate with a lever from [Pandora's Box :link:](https://gamebanana.com/gamefiles/9518)._
   - When used together, flag touch switches and flag switch gates can be used to:
     - have multiple groups on a single screen: give them different flags (w/ different colors, icons coming soon)
     - have a group scattered on multiple screens: give the same flag to a switch in another room and it will belong to the same group. _If you do this, remember that non persistent switches get disabled when you leave the room they're in._
@@ -155,7 +155,7 @@ Exit blocks that only appear when a flag is enabled. You can also make them appe
 
 These gates can be used to block the player unless they collected a certain amount of strawberries in the chapter, campaign or save file. You can also choose if they should open once per save file, or once per session (like vanilla heart gates).
 
-They look and behave just like the Strawberry Gates from [Lunatic Helper](https://gamebanana.com/mods/53692)... and in fact they _are_ Strawberry Gates from Lunatic Helper, which is why you need to have this helper as well to use them. The only difference is that Strawberry Gates only count berries collected **during the current session**, while Save File Strawberry Gates read those **from the save** (for the current chapter, campaign, or entire save).
+They look and behave just like the Strawberry Gates from [Lunatic Helper :link:](https://gamebanana.com/mods/53692)... and in fact they _are_ Strawberry Gates from Lunatic Helper, which is why you need to have this helper as well to use them. The only difference is that Strawberry Gates only count berries collected **during the current session**, while Save File Strawberry Gates read those **from the save** (for the current chapter, campaign, or entire save).
 
 ## Decorative and Tutorial
 
@@ -308,7 +308,7 @@ The "dash" option affects both dashing and crouch dashing. If you want to only d
 
 Custom NPCs from Everest, but you can add 2 nodes to define the zone in which they can be interacted with. You can also pick to only play some frames of the chosen animation: this is mainly useful for vanilla NPCs. This also comes with presets for Granny, Oshiro and Theo, and the Badeline boss you can directly use!
 
-The "Auto Skip Enabled" option adds the possibility to auto-skip some dialogue boxes, in the same way as with the Auto-Skip Dialog Cutscene Trigger. [Check its documentation for more details.](https://github.com/EverestAPI/ModResources/wiki/Helping-Hand-Triggers#auto-skip-dialog-cutscene)
+The "Auto Skip Enabled" option adds the possibility to auto-skip some dialogue boxes, in the same way as with the Auto-Skip Dialog Cutscene Trigger. [Check its documentation for more details :link:](https://github.com/EverestAPI/ModResources/wiki/Helping-Hand-Triggers#auto-skip-dialog-cutscene).
 
 ### Custom NPC with XML
 
