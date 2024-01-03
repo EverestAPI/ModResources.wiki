@@ -1,4 +1,4 @@
-# What is [Jackal Helper](https://gamebanana.com/mods/53747)?
+# What is [Jackal Helper :link:](https://gamebanana.com/mods/53747)?
 
 Welcome to Jackal Helper! If you've ever thought, "Hey, I need a really obscure entity!", this is the place to be! Jackal Helper is host to whatever Jackal makes and could be interesting to publish, or anything that randomly get requested. This helper doesn't really have a theme, but will likely be updated whenever Jackal post a new map (if they ever get around to finishing Cryoshock).
 
