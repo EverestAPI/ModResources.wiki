@@ -16,7 +16,7 @@
   * [Reskinnable Swap Blocks and Reskinnable Kevins](#reskinnable-swap-blocks-and-reskinnable-kevins)
   * [Customizable Glass Blocks](#customizable-glass-blocks)
   * [Custom Summit Checkpoints](#custom-summit-checkpoints)
-  * [Reskinnable Floating Debris](#reskinnable-floating-depris)
+  * [Reskinnable Floating Debris](#reskinnable-floating-debris)
   * [Reskinnable Playback Billboards](#reskinnable-playback-billboards)
   * [Custom Seeker Barrier](#custom-seeker-barriers)
   * [Custom Memorial with Dreaming Option](#custom-memorial-with-dreaming-option)
