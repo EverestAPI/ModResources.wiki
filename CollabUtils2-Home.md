@@ -14,7 +14,7 @@ If anything is wrong or unclear, yell at Maddie (maddie480#4596 on [the Celeste 
   - [Randomized session flags ("weather")](#randomized-session-flags-weather)
   - [Stickers on the journal](#stickers-on-the-journal)
 - [Lazy Loading](#lazy-loading)
-- ["Learn" tab in the chapter panel with gym teleports](learn-tab-in-the-chapter-panel-with-gym-teleports)
+- ["Learn" tab in the chapter panel with gym teleports](#learn-tab-in-the-chapter-panel-with-gym-teleports)
 
 ## Setting up your mod as a collab
 
