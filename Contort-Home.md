@@ -1,4 +1,4 @@
-# What is [Contort Helper](https://gamebanana.com/mods/53701)?
+# What is [Contort Helper :link:](https://gamebanana.com/mods/53701)?
 
 Contort Helper is a code mod that allows you to contort and bend Celeste to your will with a variety of effects, entities, controllers, and triggers.
 
