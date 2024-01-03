@@ -20,7 +20,7 @@
   * [Pop Strawberry Seeds](#pop-strawberry-seeds)
   * [Pause Badeline Bosses](#pause-badeline-bosses)
   * [Disable Ice Physics](#disable-ice-physics)
-  * [Activate Timed Touch Switches Timer](#activate-timed-touch-switches-timer-requires-outback-helper)
+  * [Activate Timed Touch Switches Timer (requires Outback Helper)](#activate-timed-touch-switches-timer-requires-outback-helper)
   * [Instant Lava Blocker](#instant-lava-blocker)
   * [Extended Dialog Cutscene](#extended-dialog-cutscene)
   * [Set Custom Inventory](#set-custom-inventory)
