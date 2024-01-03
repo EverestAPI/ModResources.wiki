@@ -51,7 +51,7 @@ You can define functions other than these, and call them whenever you want, in o
 
 Lua Cutscenes provides many helper functions that let you do things in your cutscenes; a full list is available [here](https://maddie480.ovh/lua-cutscenes-documentation/modules/helper_functions.html), and the lua code those functions are written in is [here](https://github.com/Cruor/LuaCutscenes/blob/master/LuaCutscenes/Assets/LuaCutscenes/helper_functions.lua).
 
-To call a function, for example [`setCameraOffset`](https://storage.googleapis.com/lua-cutscenes-documentation/modules/helper_functions.html#helpers.setCameraOffset), you write the name of the function (you don't need to put `helpers`), followed by the list of arguments you want to give it, like this:
+To call a function, for example [`setCameraOffset`](https://maddie480.ovh/lua-cutscenes-documentation/modules/helper_functions.html#helpers.setCameraOffset), you write the name of the function (you don't need to put `helpers`), followed by the list of arguments you want to give it, like this:
 
 ```lua
 function onBegin()
@@ -256,7 +256,7 @@ In Monocle (the engine Celeste is built with), there's a concept of _coroutines_
 You can tell that a C# method can be made into a coroutine because it will return an `IEnumerator`.
 
 Additionally, the `onBegin` and `onTalk` functions are set up as coroutines, which means that they can be paused and resumed later.
-This is why only they can call functions like [`wait`](https://storage.googleapis.com/lua-cutscenes-documentation/modules/helper_functions.html#helpers.wait) and [`say`](https://storage.googleapis.com/lua-cutscenes-documentation/modules/helper_functions.html#helpers.say) ­— these functions need some way to pause the function and then resume it after the waiting or dialog is finished.
+This is why only they can call functions like [`wait`](https://maddie480.ovh/lua-cutscenes-documentation/modules/helper_functions.html#helpers.wait) and [`say`](https://maddie480.ovh/lua-cutscenes-documentation/modules/helper_functions.html#helpers.say) ­— these functions need some way to pause the function and then resume it after the waiting or dialog is finished.
 In addition to calling those helper functions, you can do things like calling other coroutines with `coroutine.yield`.
 
 ## `yield`
