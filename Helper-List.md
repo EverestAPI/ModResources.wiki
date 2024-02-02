@@ -18,4 +18,4 @@ Documentation: https://github.com/maddie480/MaddieHelpingHand#readme
 ### Lua Cutscenes
 
 Download: https://gamebanana.com/mods/53678  
-Documentation: https://max480.ovh/lua-cutscenes-documentation/index.html
+Documentation: https://maddie480.ovh/lua-cutscenes-documentation/index.html
