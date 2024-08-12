@@ -54,6 +54,8 @@
 	 * [Set Flag On Action Controller](#set-flag-on-action-controller)
 	 * [Expand Trigger Controller](#expand-trigger-controller)
 	 * [Disable Controls Controller](#disable-controls-controller)
+	 * [Spike Refill Controller](#spike-refill-controller)
+	 * [Mini Heart Door Unfix Controller](#mini-heart-door-unfix-controller)
   * [NPCs](#npcs)
 	 * [More Custom NPC](#more-custom-npc)
 	 * [Custom NPC with XML](#custom-npc-with-xml)
@@ -301,6 +303,14 @@ Drop this controller on a trigger, and it will be extended to cover the entire s
 When in a room with this controller, select controls are disabled and will have no effect. You can pick between up, down, left, right, grab, jump and dash.
 
 The "dash" option affects both dashing and crouch dashing. If you want to only disable the crouch dash bind, this is not the entity you are looking for!
+
+### Spike Refill Controller
+
+Embedding spikes 1 pixel into the ground makes them harmless, but prevents dashes from refilling when standing on them. This controller makes it possible to regain a dash on such spikes, optionally depending on a flag being enabled.
+
+### Mini Heart Door Unfix Controller
+
+This makes the Mini Heart Doors from Collab Utils 2 broken when using the "Start Hidden" option (which makes the door drop like in Farewell)... more specifically, it undoes [this pull request](https://github.com/EverestAPI/CelesteCollabUtils2/pull/60). It was made for the Flusheline Collab because someone somehow relied on the heart doors being broken, and now someone else wants this to be publicly available for some reason. So here it is :woman_shrugging: 
 
 ## NPCs
 
