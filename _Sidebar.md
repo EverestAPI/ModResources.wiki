@@ -10,7 +10,7 @@
 [AltSides Customisable Fields](AltSides-Customisable-Fields)
 
 ## Brokemia Helper
-[Brokemia Helper Entities](BrokemiaHelper-Entities)
+[Brokemia Helper Entities](BrokemiaHelper-Entities)  
 [Brokemia Helper Triggers](BrokemiaHelper-Triggers)
 
 ## CollabUtils2
