@@ -22,8 +22,15 @@ Example:
 
 ## Dialog Extensions
 
-TODO
+### `{BH+OTHER_DIALOG_ID}`
+
+Works almost identically to the vanilla `{+OTHER_DIALOG_ID}` but the text string is inserted right before showing the dialog, rather than while initially loading the game. This is mainly useful for code mods to swap out parts of dialog dynamically.
+
+### `{BH!10!TEXT|SEPARATED|BY|PIPES}`
+
+If you want to use this, please ask first, I looked through the code and this is more jank than I remember.
 
 ## Lönn Scripts
+> Requires the [Lönn Scripts mod](https://gamebanana.com/tools/8050)
 
-TODO
+Use `Copy Room` to save the current room to your clipboard, then `Paste Room` to paste it into a map. `Paste Room At Mouse` will paste at wherever your mouse is located, rather than at the location the room was at in the map it was copied from
