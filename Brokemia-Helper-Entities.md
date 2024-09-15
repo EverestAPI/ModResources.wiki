@@ -1,4 +1,4 @@
-## BrokemiaHelper Entities
+## Brokemia Helper Entities
 
 ### Table of Contents
 
