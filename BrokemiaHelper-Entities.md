@@ -4,11 +4,18 @@
 
   - [Dash Springs](#dash-springs)
   - [Big Springs](#big-springs)
-  - [test](#test)
-  - [test](#test)
-  - [test](#test)
-  - [test](#test)
-  - [test](#test)
+  - [Cave Walls](#cave-walls)
+  - [Non-Badeline Moving Blocks](#non-badeline-moving-blocks)
+  - [Floatier Space Blocks](#floatier-space-blocks)
+  - [Troll Strawberries](#troll-strawberries)
+  - [Move Block Barriers](#move-block-barriers)
+  - [Cassette Cassettes](#cassette-cassettes)
+  - [Cassette Dream Blocks](#cassette-dream-blocks)
+  - [Cassette Intro Cars](#cassette-intro-cars)
+  - [Cassette Spinners](#cassette-spinners)
+  - [Vineinator](#vineinator)
+  - [CelesteNet Flag Synchronizers](#celestenet-flag-synchronizers)
+  - [Questionable Flag Controller](#questionable-flag-controller)
 
 ### Dash Springs
 
