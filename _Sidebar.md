@@ -9,6 +9,9 @@
 [AltSides Home](AltSides-Home)  
 [AltSides Customisable Fields](AltSides-Customisable-Fields)
 
+## Brokemia Helper
+[Brokemia Helper Entities](BrokemiaHelper-Entities)
+
 ## CollabUtils2
 [CollabUtils2 Home](CollabUtils2-Home)  
 [CollabUtils2 Entities](CollabUtils2-Entities)  
