@@ -11,7 +11,7 @@
 
 ## Brokemia Helper
 [Brokemia Helper Entities](Brokemia-Helper-Entities)  
-[Brokemia Helper Triggers](Brokemia-Helper-Triggers)
+[Brokemia Helper Triggers](Brokemia-Helper-Triggers)  
 [Brokemia Helper Extra Features](Brokemia-Helper-Extra-Features)
 
 ## CollabUtils2
