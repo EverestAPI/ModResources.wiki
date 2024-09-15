@@ -3,6 +3,12 @@
 ### Table of Contents
 
   - [Dash Springs](#dash-springs)
+  - [Big Springs](#big-springs)
+  - [test](#test)
+  - [test](#test)
+  - [test](#test)
+  - [test](#test)
+  - [test](#test)
 
 ### Dash Springs
 
@@ -63,15 +69,3 @@ When a player is in the same room as this entity, any changes to the flag specif
 ### Questionable Flag Controller
 
 Sets flags based on things you really should not be setting flags for. I don't know who would use this, but I will remove it so fast if it gets abused, so watch yourself.
-
-### Persistent MiniTextbox Trigger
-
-Spawns a mini textbox that closes after a configurable amount of time (or never). Comes with some other small additions that I don't feel like explaining.
-
-### Start Tron State Trigger
-
-Switches the player into the "Tron" state, which has the player forever in a feather, leaving trails behind them that kill them if they're still in the Tron state. Speed and color are customizable.
-
-### Stop Tron State Trigger
-
-Switches the player from the Tron state back to normal.
