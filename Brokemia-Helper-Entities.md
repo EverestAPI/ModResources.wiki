@@ -106,11 +106,11 @@ Be careful of the Animate Wiggles and Animate Snake options, as they may cause l
 
 A small flower that poofs into a bunch of particles that fly away when the player moves through it.
 
-## Flower Field
+### Flower Field
 
 Places decals and dandelions randomly over an area.
 
-## Tall Grass
+### Tall Grass
 Grass that parts around the player and shakes when you walk through it.
 
 Rustling sounds are intended to be added to this at some point, but are not yet present.
