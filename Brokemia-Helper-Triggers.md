@@ -1,4 +1,4 @@
-## BrokemiaHelper Triggers
+## Brokemia Helper Triggers
 
 ### Table of Contents
 
