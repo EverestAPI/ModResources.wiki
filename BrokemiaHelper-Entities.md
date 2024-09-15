@@ -9,13 +9,22 @@
   - [Floatier Space Blocks](#floatier-space-blocks)
   - [Troll Strawberries](#troll-strawberries)
   - [Move Block Barriers](#move-block-barriers)
-  - [Cassette Cassettes](#cassette-cassettes)
-  - [Cassette Dream Blocks](#cassette-dream-blocks)
-  - [Cassette Intro Cars](#cassette-intro-cars)
-  - [Cassette Spinners](#cassette-spinners)
-  - [Vineinator](#vineinator)
+  - [Theo Respawn](#theo-respawn)
+  - [Universal Accelerator](#universal-accelerator)
   - [CelesteNet Flag Synchronizers](#celestenet-flag-synchronizers)
   - [Questionable Flag Controller](#questionable-flag-controller)
+  - [Dependency Flag Controller](#dependency-flag-controller)
+  - [Cassette Entities](#cassette-entities)
+    - [Cassette Cassettes](#cassette-cassettes)
+    - [Cassette Dream Blocks](#cassette-dream-blocks)
+    - [Cassette Intro Cars](#cassette-intro-cars)
+    - [Cassette Spinners](#cassette-spinners)
+  - [Decorations](#decorations)
+    - [Vineinator](#vineinator)
+    - [Dandelion](#dandelion)
+    - [Flower Field](#flower-field)
+    - [Tall Grass](#tall-grass)
+
 
 ### Dash Springs
 
@@ -47,6 +56,28 @@ Barriers that act like a wall for move blocks but allow everything else through.
 
 Have support for several modded move blocks, more can be added by request.
 
+### Theo Respawn
+
+Spawns Theo at the closest Theo Respawn when entering the room/respawning, rather than placing him at a fixed location every time. Individual respawns can be toggled with flags.
+
+### Universal Accelerator
+
+Accelerates the player and any holdables that enter it at a constant rate.
+
+### CelesteNet Flag Synchronizers
+
+When a player is in the same room as this entity, any changes to the flag specified will be sent to other players in the same map (whether those other players are in the same room as a synchronizer or not)
+
+### Questionable Flag Controller
+
+Sets flags based on things you really should not be setting flags for. I don't know who would use this, but I will remove it so fast if it gets abused, so watch yourself.
+
+### Dependency Flag Controller
+
+Sets a flag if a certain dependency is installed.
+
+## Cassette Entities
+
 ### Cassette Cassettes 
 
 Cassettes that blink on and off like cassette blocks.
@@ -63,16 +94,23 @@ Intro cars that blink on and off like cassette blocks.
 
 Spinners that blink on and off like cassette blocks. Spinner juice not included because I never got around to it. If you want it just ask.
 
+## Decorations
+
 ### Vineinator
 
 Generates decorative vines in a way similar to the vanilla vine decals. Highly customizable.
 
 Be careful of the Animate Wiggles and Animate Snake options, as they may cause lag when overused.
 
-### CelesteNet Flag Synchronizers
+### Dandelion
 
-When a player is in the same room as this entity, any changes to the flag specified will be sent to other players in the same map (whether those other players are in the same room as a synchronizer or not)
+A small flower that poofs into a bunch of particles that fly away when the player moves through it.
 
-### Questionable Flag Controller
+## Flower Field
 
-Sets flags based on things you really should not be setting flags for. I don't know who would use this, but I will remove it so fast if it gets abused, so watch yourself.
+Places decals and dandelions randomly over an area.
+
+## Tall Grass
+Grass that parts around the player and shakes when you walk through it.
+
+Rustling sounds are intended to be added to this at some point, but are not yet present.
