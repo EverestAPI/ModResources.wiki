@@ -9,7 +9,7 @@
 
 ### Persistent MiniTextbox Trigger
 
-Spawns a mini textbox that closes after a configurable amount of time (or never). Comes with some other small additions that I don't feel like explaining.
+Spawns a mini textbox that closes after a configurable amount of time (or never). Comes with some other small niceties.
 
 ### Start Tron State Trigger
 
