@@ -24,6 +24,7 @@
     - [Dandelion](#dandelion)
     - [Flower Field](#flower-field)
     - [Tall Grass](#tall-grass)
+    - [Decal Blender](#decal-blender)
 
 
 ### Dash Springs
@@ -114,3 +115,6 @@ Places decals and dandelions randomly over an area.
 Grass that parts around the player and shakes when you walk through it.
 
 Rustling sounds are intended to be added to this at some point, but are not yet present.
+
+### Decal Blender
+Applies specific BlendState settings to the decals contained within it. The decals are rendered to a render target the size of this entity using the specific blend state, then the render target is rendered to the scene using the default blend state.
