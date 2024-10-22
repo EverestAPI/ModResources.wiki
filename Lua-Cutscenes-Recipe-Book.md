@@ -56,7 +56,7 @@ To call a function, for example [`setCameraOffset` :link:](https://maddie480.ovh
 ```lua
 function onBegin()
   -- set the camera offset to 0.5 in the x direction
-  setCameraOffset(0.5)
+  setCameraOffset(0.5, 0.0)
 
   -- wait for 1 second
   wait(1)
