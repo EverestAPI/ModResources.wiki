@@ -218,7 +218,7 @@ end
 local function badeline_vanishes()
   -- tell the badeline entity to disappear
   badeline:Vanish()
-  Input.Rumble(getEnum("Celeste.RumbleStrength", "Medium"), getEnum("Celeste.RumbleLength", "Medium"))
+  celeste.Input.Rumble(getEnum("Celeste.RumbleStrength", "Medium"), getEnum("Celeste.RumbleLength", "Medium"))
   -- clear the stored variable so the memory can be used for something else
   badeline = nil
 
