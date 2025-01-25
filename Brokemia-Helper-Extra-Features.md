@@ -31,6 +31,6 @@ Works almost identically to the vanilla `{+OTHER_DIALOG_ID}` but the text string
 If you want to use this, please ask first, I looked through the code and this is more jank than I remember.
 
 ## Lönn Scripts
-> Requires the [Lönn Scripts mod](https://gamebanana.com/tools/8050)
+> Requires the [Lönn Scripts mod :link:](https://gamebanana.com/tools/8050)
 
 Use `Copy Room` to save the current room to your clipboard, then `Paste Room` to paste it into a map. `Paste Room At Mouse` will paste at wherever your mouse is located, rather than at the location the room was at in the map it was copied from
