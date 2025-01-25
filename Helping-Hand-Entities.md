@@ -310,7 +310,7 @@ Embedding spikes 1 pixel into the ground makes them harmless, but prevents dashe
 
 ### Mini Heart Door Unfix Controller
 
-This makes the Mini Heart Doors from Collab Utils 2 broken when using the "Start Hidden" option (which makes the door drop like in Farewell)... more specifically, it undoes [this pull request](https://github.com/EverestAPI/CelesteCollabUtils2/pull/60). It was made for the Flusheline Collab because someone somehow relied on the heart doors being broken, and now someone else wants this to be publicly available for some reason. So here it is :woman_shrugging: 
+This makes the Mini Heart Doors from Collab Utils 2 broken when using the "Start Hidden" option (which makes the door drop like in Farewell)... more specifically, it undoes [this pull request :link:](https://github.com/EverestAPI/CelesteCollabUtils2/pull/60). It was made for the Flusheline Collab because someone somehow relied on the heart doors being broken, and now someone else wants this to be publicly available for some reason. So here it is :woman_shrugging: 
 
 ## NPCs
 
