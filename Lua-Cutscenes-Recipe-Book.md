@@ -13,7 +13,7 @@ This path should use `/` characters rather than `\`, even on windows, due to the
 When something happens (like the player talking to a Lua Talker or entering a Lua Cutscene Trigger), one of the functions in that lua file will be run (provided it exists), and can take arguments (though it doesn't have to). All cutscenes can define the following functions:
 
 ```lua
-function onBegin(room)
+function onBegin()
   -- cutscene code goes here, and will be run when the cutscene begins
   -- this one gets to do things that take time (more on that later!)
 end
@@ -226,7 +226,7 @@ local function badeline_vanishes()
   wait()
 end
 
-function onBegin(room)
+function onBegin()
   disableMovement()
   badeline_appears()
   say("EXAMPLE_CUTSCENE_DIALOG_1")
