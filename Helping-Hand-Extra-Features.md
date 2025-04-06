@@ -4,10 +4,12 @@
 
   * [Animated Parallax Stylegrounds](#animated-parallax-stylegrounds)
   * [HD Parallax Stylegrounds](#hd-parallax-stylegrounds)
+  * [Animated HD Parallax Stylegrounds](#animated-hd-parallax-stylegrounds)
   * [Reskinning Strawberries in Menus](#reskinning-strawberries-in-menus)
   * [Custom Wipes](#custom-wipes)
   * [Map Comments](#map-comments)
   * [Custom Chapter Number](#custom-chapter-number)
+  * [Different endscreens for each side](#different-endscreens-for-each-side)
 
 </details>
 
@@ -47,6 +49,13 @@ There are some quirks to take into account though:
 - Depending on whether the styleground is set to be in the background or in the foreground, it will render **behind or in front of everything else, including other stylegrounds**. This is because the entire gameplay is on a 320x180 "layer", so inserting a HD styleground in there would require changing how level rendering works, as opposed to just rendering a styleground behind / in front of gameplay.
 - you might need to multiply X/Y and Scroll X / Scroll Y values by 6 compared to what you usually type, since 1920x1080 is 6 times 320x180.
 
+
+## Animated HD Parallax Stylegrounds
+
+A fusion of the above: add all your frames in `Graphics/Atlases/Gameplay/bgs/MaxHelpingHand/animatedHdParallax/YourModName/bgName00.png`, `bgName01.png`, etc... then, set up one of the frames as a parallax styleground in Ahorn / Lönn as you would for a regular parallax.
+
+You can customize FPS and frame order with a `meta.yaml` file like for [animated parallax stylegrounds](#animated-parallax-stylegrounds), and you need to take the quirks of [HD parallax stylegrounds](#hd-parallax-stylegrounds) into account as well.
+
 ## Reskinning Strawberries in Menus
 
 This allows you to reskin the strawberry on chapter cards or in the pause menu.
@@ -77,3 +86,41 @@ maddiehelpinghand_chapternumber_max480_18_switchybois2= Switchy Switchy Chapter
 gives this result:
 
 ![image](https://github.com/EverestAPI/ModResources/assets/52103563/ffcb3043-ee4e-4a6e-b3e7-d0eb22a942e6)
+
+
+## Different endscreens for each side
+
+Helping Hand adds support for having **different endscreen images for each side** of the same map, with a `CompleteScreensBySide` entry in the map's `meta.yaml`:
+
+```yaml
+CompleteScreen:
+    Title:
+        ASide: "AREACOMPLETE_NORMAL"
+        BSide: "AREACOMPLETE_BSIDE"
+        CSide: "AREACOMPLETE_CSIDE"
+        FullClear: "AREACOMPLETE_NORMAL_FULLCLEAR"
+    MusicBySide:
+      - event:/music/menu/complete_area
+      - event:/music/menu/complete_bside
+      - event:/music/menu/complete_cside
+CompleteScreensBySide:
+    Normal:
+        Atlas: "Endscreens/yourname/campaignname"
+        Layers:
+          - Type: "layer"
+            Images: [ "00_aside" ]
+    BSide:
+        Atlas: "Endscreens/yourname/campaignname"
+        Layers:
+          - Type: "layer"
+            Images: [ "00_bside" ]
+    CSide:
+        Atlas: "Endscreens/yourname/campaignname"
+        Layers:
+          - Type: "layer"
+            Images: [ "00_cside" ]
+```
+
+As shown here, the `Title` and `MusicBySide` properties should stay in the `CompleteScreen` entry. Everest already provides a way to make them different for each side.
+
+The rest of the properties (`Atlas`, `Start`, `Center`, `Offset` and `Layers`) should be put in a `CompleteScreensBySide` entry, and can be set to different values for each side in order to define different endscreens. If one of the sides is omitted, the game will use the properties defined in `CompleteScreen` instead.
