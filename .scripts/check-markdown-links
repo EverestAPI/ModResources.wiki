@@ -30,7 +30,7 @@ check_external_links() {
 	if [[ -v external_links[@] ]]; then
 		#shellcheck disable=2016
 		printf "$FILENAME:%s\n" "${external_links[@]}" | \
-			parallel 'link={}; file=$(echo "$link" | cut -d: -f1,2); link=${link#"$file":}
+			parallel -P 1 'link={}; sleep 5; file=$(echo "$link" | cut -d: -f1,2); link=${link#"$file":}
 				curl --head --fail --silent --connect-timeout 3 --output /dev/null $link || \
 				curl --fail --silent --connect-timeout 3 --range 0-0 --output /dev/null $link || \
 				{ echo $file: [error] link not found: $link; exit 1; }' \
