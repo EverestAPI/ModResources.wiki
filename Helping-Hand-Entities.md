@@ -56,7 +56,7 @@
 	 * [Disable Controls Controller](#disable-controls-controller)
 	 * [Spike Refill Controller](#spike-refill-controller)
 	 * [Mini Heart Door Unfix Controller](#mini-heart-door-unfix-controller)
-         * [Set Flag On PICO-8 Completion / Berry Collection Controller](#set-flag-on-pico-8-completion--berry-collection-controller)
+	 * [Set Flag On PICO-8 Completion / Berry Collection Controller](#set-flag-on-pico-8-completion--berry-collection-controller)
   * [NPCs](#npcs)
 	 * [More Custom NPC](#more-custom-npc)
 	 * [Custom NPC with XML](#custom-npc-with-xml)
