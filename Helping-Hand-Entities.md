@@ -312,6 +312,10 @@ Embedding spikes 1 pixel into the ground makes them harmless, but prevents dashe
 
 This makes the Mini Heart Doors from Collab Utils 2 broken when using the "Start Hidden" option (which makes the door drop like in Farewell)... more specifically, it undoes [this pull request :link:](https://github.com/EverestAPI/CelesteCollabUtils2/pull/60). It was made for the Flusheline Collab because someone somehow relied on the heart doors being broken, and now someone else wants this to be publicly available for some reason. So here it is :woman_shrugging: 
 
+### Set Flag On PICO-8 Completion / Berry Collection Controller
+
+These controllers allow you to have a flag set if the player plays PICO-8 using a console **in the same room as the controller**, and reaches the ending flag or collects a certain amount of berries. _(Note: Vanilla PICO-8 has 18 berries in total.)_
+
 ## NPCs
 
 ### More Custom NPC
