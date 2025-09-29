@@ -30,6 +30,20 @@ Works almost identically to the vanilla `{+OTHER_DIALOG_ID}` but the text string
 
 If you want to use this, please ask first, I looked through the code and this is more jank than I remember.
 
+## Portrait Extensions
+
+### `BrokemiaHelper_noPortrait`
+
+Include this tag in a portrait definition to have no portrait for the textboxes. This is mainly important to center the text properly.
+```xml
+<Sprites>
+  <portrait_madeline path="madeline/" sfx="madeline" textbox="madeline" BrokemiaHelper_noPortrait="true">
+    <Center/>
+    ...
+  </portrait>
+</Sprites>
+```
+
 ## Lönn Scripts
 > Requires the [Lönn Scripts mod :link:](https://gamebanana.com/tools/8050)
 
