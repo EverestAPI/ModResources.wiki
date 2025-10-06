@@ -376,7 +376,7 @@ This is more fragile, especially if those functions outlive your main cutscene f
 Here is a helper function to convert a Lua function into a Monocle Coroutine:
 
 ```lua
-local lua_helper = celesteMod.LuaCutscenes.LuaHelper
+local lua_helper = require("#Celeste.Mod.LuaCutscenes.LuaHelper")
 local monocle = require("#monocle")
 
 local function makeCoroutine(func)
@@ -387,7 +387,7 @@ end
 This can be used like this:
 
 ```lua
-local lua_helper = celesteMod.LuaCutscenes.LuaHelper
+local lua_helper = require("#Celeste.Mod.LuaCutscenes.LuaHelper")
 local monocle = require("#monocle")
 
 local function makeCoroutine(func)
